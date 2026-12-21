@@ -1,0 +1,392 @@
+{
+  "status": "pass",
+  "reference": "QGIS 4.2.3 reference outputs",
+  "candidate": "portable Conda repository outputs",
+  "files_compared": 55,
+  "files": {
+    "01_Data\\03_Final\\E1_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\E1_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 3,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\E2_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\E2_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 3,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\E4_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\E4_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 6,
+      "numeric_columns": 3,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\E5_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 5,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\E5_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\E6_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 9,
+      "numeric_columns": 7,
+      "maximum_absolute_numeric_difference": 1.7763568394002505e-15
+    },
+    "01_Data\\03_Final\\E6_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 9,
+      "numeric_columns": 6,
+      "maximum_absolute_numeric_difference": 1.7763568394002505e-15,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M1_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M1_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M2_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M2_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M3_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M3_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 7,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M4_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M4_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M5_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M5_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 7,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M6_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M6_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\M7_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\M7_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\03_Final\\Residents_pre_normalization.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\03_Final\\Residents_pre_normalization.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\E1_normalized.csv": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 5,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\E1_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\E2_normalized.csv": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 5,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\E2_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\E4_normalized.csv": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 5,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\E4_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 7,
+      "numeric_columns": 4,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\E5_normalized.csv": {
+      "rows": 2325,
+      "columns": 8,
+      "numeric_columns": 6,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\E5_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 8,
+      "numeric_columns": 5,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\E6_normalized.csv": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 1.7763568394002505e-15
+    },
+    "01_Data\\04_Normalized\\E6_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 10,
+      "numeric_columns": 7,
+      "maximum_absolute_numeric_difference": 1.7763568394002505e-15,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M1_normalized.csv": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 11,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M1_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M2_normalized.csv": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 11,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M2_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M3_normalized.csv": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M3_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M4_normalized.csv": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M4_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 12,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M5_normalized.csv": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 9,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M5_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 11,
+      "numeric_columns": 8,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M6_normalized.csv": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 11,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M6_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\M7_normalized.csv": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 11,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\M7_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\04_Normalized\\Residents_normalized.csv": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 11,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\04_Normalized\\Residents_normalized.gpkg": {
+      "rows": 2325,
+      "columns": 13,
+      "numeric_columns": 10,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\05_Prioritization\\final_prioritization_index.csv": {
+      "rows": 2325,
+      "columns": 42,
+      "numeric_columns": 40,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    "01_Data\\05_Prioritization\\final_prioritization_index.gpkg": {
+      "rows": 2325,
+      "columns": 42,
+      "numeric_columns": 39,
+      "maximum_absolute_numeric_difference": 0.0,
+      "crs": "EPSG:4326",
+      "topologically_equal_geometries": 2325
+    },
+    "01_Data\\05_Prioritization\\final_prioritization_top100.csv": {
+      "rows": 100,
+      "columns": 42,
+      "numeric_columns": 40,
+      "maximum_absolute_numeric_difference": 0.0
+    }
+  }
+}

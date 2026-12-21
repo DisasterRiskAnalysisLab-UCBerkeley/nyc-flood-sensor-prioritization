@@ -1,0 +1,7 @@
+metric,tracts,eligible_tracts,excluded_to_zero,unique_eligible_totals,tied_eligible_value_groups,largest_tie_group,minimum_nonzero_percentile,maximum_percentile,tracts_at_one,pre_normalization_fields_unchanged,csv_gpkg_attributes_match
+Residents,2325,1159,1166,1158,1,2,0.0008628127696289,1.0,1,yes,yes
+E1,2325,2227,98,2194,33,2,0.0004490345756623,1.0,1,yes,yes
+E2,2325,2239,86,2106,109,6,0.0004466279589102,1.0,3,yes,yes
+E4,2325,2239,86,1403,292,213,0.0004466279589102,1.0,213,yes,yes
+E5,2325,2274,51,381,282,25,0.0004397537379067,1.0,1,yes,yes
+E6,2325,431,1894,364,35,13,0.0023201856148491,1.0,1,yes,yes

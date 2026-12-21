@@ -1,0 +1,13 @@
+{
+  "purpose": "diagnostic comparison only; archived legacy residents are not an input",
+  "matched_tracts": 2325,
+  "current_positive_tracts": 1159,
+  "legacy_positive_tracts": 2010,
+  "pearson_total_correlation": 0.3943727419121988,
+  "spearman_rank_correlation": 0.6631877685135907,
+  "top_100_overlap": 45,
+  "current_total_sum": 21951.914638657905,
+  "legacy_total_sum": 51283.49097126024,
+  "current_maximum": 1193.9787034482758,
+  "legacy_maximum": 1040.2959717025929
+}

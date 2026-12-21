@@ -1,0 +1,47 @@
+{
+  "E1": {
+    "tracts": 2325,
+    "nonzero_tracts": 2226,
+    "minimum": 0.0,
+    "mean": 0.6241907956989248,
+    "maximum": 1.0,
+    "source_missing_tracts": 98,
+    "source_missing_positive_population_tracts": 14
+  },
+  "E2": {
+    "tracts": 2325,
+    "nonzero_tracts": 2236,
+    "minimum": 0.0,
+    "mean": 15.915189580756543,
+    "maximum": 86.51381995198139,
+    "allocated_school_floor_area_sqft": 147519757.0,
+    "excluded_bbls": 13,
+    "statistical_high_outlier_bbls": 10
+  },
+  "E4": {
+    "tracts": 2325,
+    "nonzero_tracts": 2026,
+    "minimum": 0.0,
+    "mean": 0.9349196218650716,
+    "maximum": 8.12843274877116,
+    "valid_unique_centers": 903,
+    "invalid_coordinate_records": 58
+  },
+  "E5": {
+    "tracts": 2325,
+    "nonzero_tracts": 2274,
+    "minimum": 0.0,
+    "mean": 0.7307222222222223,
+    "maximum": 0.8641666666666667,
+    "source_incomplete_zero_population_tracts": 51
+  },
+  "E6": {
+    "tracts": 2325,
+    "nonzero_tracts": 431,
+    "minimum": 0.0,
+    "mean": 0.02537763616879801,
+    "maximum": 0.6535950347786201,
+    "positive_reporting_deficit_tracts": 431,
+    "slope_calls_per_flooded_lot": 0.131118460669515
+  }
+}

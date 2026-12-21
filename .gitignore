@@ -1,0 +1,23 @@
+# Downloaded inputs. M1 is the deliberate small stored snapshot retained in Git.
+01_Data/01_Input/**
+!01_Data/01_Input/M1/
+!01_Data/01_Input/M1/**
+
+# Reproducible caches and notebook runtime files
+01_Data/02_Intermediate/**
+__pycache__/
+.ipynb_checkpoints/
+
+# Spatial outputs duplicate the versioned CSV attributes and are regenerated locally.
+01_Data/03_Final/*.gpkg
+01_Data/04_Normalized/*.gpkg
+01_Data/05_Prioritization/*.gpkg
+
+# Temporary downloads
+*.part
+*.tmp
+
+# OS/editor files
+desktop.ini
+.DS_Store
+.vscode/

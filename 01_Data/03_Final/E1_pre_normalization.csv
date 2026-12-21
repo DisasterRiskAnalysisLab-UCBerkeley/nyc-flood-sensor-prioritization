@@ -1,0 +1,2326 @@
+boroct2020,boroname,ntaname,total_population,svi_source_missing,E1_total
+1000100,Manhattan,The Battery-Governors Island-Ellis Island-Liberty Island,0,True,0.0
+1000201,Manhattan,Chinatown-Two Bridges,2740,False,0.9599
+1000202,Manhattan,Lower East Side,6789,False,0.9452
+1000500,Manhattan,The Battery-Governors Island-Ellis Island-Liberty Island,0,True,0.0
+1000600,Manhattan,Chinatown-Two Bridges,10732,False,0.976
+1000700,Manhattan,Financial District-Battery Park City,8653,False,0.0951
+1000800,Manhattan,Chinatown-Two Bridges,9189,False,0.9243
+1000900,Manhattan,Financial District-Battery Park City,1906,False,0.1078
+1001001,Manhattan,Lower East Side,1615,False,0.3309
+1001002,Manhattan,Lower East Side,5520,False,0.9449
+1001200,Manhattan,Lower East Side,4372,False,0.8171
+1001300,Manhattan,Financial District-Battery Park City,4844,False,0.1611
+1001401,Manhattan,Lower East Side,3071,False,0.5035
+1001402,Manhattan,Lower East Side,3133,False,0.819
+1001501,Manhattan,Financial District-Battery Park City,7749,False,0.6537
+1001502,Manhattan,Financial District-Battery Park City,8133,False,0.4261
+1001600,Manhattan,Chinatown-Two Bridges,8133,False,0.8494
+1001800,Manhattan,Lower East Side,7271,False,0.8553
+1002000,Manhattan,East Village,5015,False,0.9481
+1002100,Manhattan,Tribeca-Civic Center,7379,False,0.1504
+1002201,Manhattan,Lower East Side,6689,False,0.8926
+1002202,Manhattan,East Village,2422,False,0.5476
+1002400,Manhattan,East Village,4385,False,0.9604
+1002500,Manhattan,Chinatown-Two Bridges,5289,False,0.9952
+1002601,Manhattan,East Village,4171,False,0.8445
+1002602,Manhattan,East Village,3683,False,0.6252
+1002700,Manhattan,Chinatown-Two Bridges,1253,False,0.9175
+1002800,Manhattan,East Village,6483,False,0.7161
+1002901,Manhattan,Tribeca-Civic Center,1453,False,0.8306
+1002902,Manhattan,Chinatown-Two Bridges,4197,False,0.8218
+1003001,Manhattan,Lower East Side,3718,False,0.5917
+1003002,Manhattan,East Village,3126,False,0.7058
+1003100,Manhattan,Tribeca-Civic Center,2684,False,0.398
+1003200,Manhattan,East Village,8000,False,0.4056
+1003300,Manhattan,Tribeca-Civic Center,5647,False,0.1122
+1003400,Manhattan,East Village,6981,False,0.4543
+1003601,Manhattan,Lower East Side,2940,False,0.8365
+1003602,Manhattan,East Village,3561,False,0.6959
+1003700,Manhattan,SoHo-Little Italy-Hudson Square,3338,False,0.2029
+1003800,Manhattan,East Village,8137,False,0.5301
+1003900,Manhattan,Tribeca-Civic Center,6830,False,0.258
+1004001,Manhattan,East Village,3004,False,0.3674
+1004002,Manhattan,East Village,6135,False,0.2685
+1004100,Manhattan,SoHo-Little Italy-Hudson Square,7854,False,0.7224
+1004200,Manhattan,East Village,5347,False,0.3909
+1004300,Manhattan,SoHo-Little Italy-Hudson Square,3788,False,0.522
+1004400,Manhattan,Stuyvesant Town-Peter Cooper Village,16629,False,0.2111
+1004500,Manhattan,SoHo-Little Italy-Hudson Square,1189,False,0.5885
+1004700,Manhattan,SoHo-Little Italy-Hudson Square,2714,False,0.1264
+1004800,Manhattan,Gramercy,6541,False,0.1595
+1004900,Manhattan,SoHo-Little Italy-Hudson Square,4411,False,0.363
+1005000,Manhattan,Gramercy,5042,False,0.2052
+1005200,Manhattan,Midtown South-Flatiron-Union Square,3254,False,0.1757
+1005400,Manhattan,Midtown South-Flatiron-Union Square,4851,False,0.1888
+1005501,Manhattan,Greenwich Village,5073,False,0.2974
+1005502,Manhattan,Greenwich Village,1912,False,0.4387
+1005600,Manhattan,Midtown South-Flatiron-Union Square,4190,False,0.5166
+1005700,Manhattan,Greenwich Village,3016,False,0.1029
+1005800,Manhattan,Midtown South-Flatiron-Union Square,4017,False,0.15
+1005900,Manhattan,Greenwich Village,5047,False,0.275
+1006000,Manhattan,Stuyvesant Town-Peter Cooper Village,5698,False,0.2955
+1006100,Manhattan,Greenwich Village,5143,False,0.2375
+1006200,Manhattan,Murray Hill-Kips Bay,4385,False,0.7463
+1006300,Manhattan,Greenwich Village,6456,False,0.3845
+1006400,Manhattan,Gramercy,7415,False,0.3719
+1006500,Manhattan,Greenwich Village,5933,False,0.3835
+1006600,Manhattan,Murray Hill-Kips Bay,12022,False,0.6564
+1006700,Manhattan,West Village,5093,False,0.1392
+1006800,Manhattan,Gramercy,8293,False,0.2299
+1006900,Manhattan,West Village,2450,False,0.1274
+1007001,Manhattan,Murray Hill-Kips Bay,3572,False,0.344
+1007002,Manhattan,Murray Hill-Kips Bay,4292,False,0.209
+1007100,Manhattan,West Village,5384,False,0.1658
+1007200,Manhattan,Murray Hill-Kips Bay,7882,False,0.1649
+1007300,Manhattan,West Village,5428,False,0.1181
+1007400,Manhattan,Midtown South-Flatiron-Union Square,4805,False,0.24
+1007500,Manhattan,West Village,3610,False,0.22
+1007600,Manhattan,Midtown South-Flatiron-Union Square,2258,False,0.3497
+1007700,Manhattan,West Village,5849,False,0.1673
+1007800,Manhattan,Murray Hill-Kips Bay,9494,False,0.312
+1007900,Manhattan,West Village,4170,False,0.2476
+1008000,Manhattan,Murray Hill-Kips Bay,5282,False,0.205
+1008100,Manhattan,Chelsea-Hudson Yards,7318,False,0.1879
+1008200,Manhattan,Midtown-Times Square,3567,False,0.1261
+1008300,Manhattan,Chelsea-Hudson Yards,4073,False,0.7174
+1008400,Manhattan,Midtown-Times Square,1466,False,0.2284
+1008601,Manhattan,Murray Hill-Kips Bay,3042,False,0.089
+1008602,Manhattan,United Nations,0,True,0.0
+1008603,Manhattan,East Midtown-Turtle Bay,5226,False,0.0548
+1008700,Manhattan,Chelsea-Hudson Yards,6216,False,0.073
+1008800,Manhattan,Murray Hill-Kips Bay,8108,False,0.1945
+1008900,Manhattan,Chelsea-Hudson Yards,5844,False,0.5471
+1009000,Manhattan,East Midtown-Turtle Bay,7775,False,0.5952
+1009100,Manhattan,Chelsea-Hudson Yards,6656,False,0.3632
+1009200,Manhattan,East Midtown-Turtle Bay,1541,False,0.3115
+1009300,Manhattan,Chelsea-Hudson Yards,10198,False,0.613
+1009400,Manhattan,Midtown-Times Square,90,False,0.0274
+1009500,Manhattan,Midtown South-Flatiron-Union Square,3151,False,0.2394
+1009600,Manhattan,Midtown-Times Square,220,False,0.0245
+1009700,Manhattan,Chelsea-Hudson Yards,4620,False,0.6596
+1009800,Manhattan,East Midtown-Turtle Bay,7426,False,0.495
+1009901,Manhattan,Chelsea-Hudson Yards,1877,False,0.0726
+1009902,Manhattan,Chelsea-Hudson Yards,3210,False,0.1837
+1009903,Manhattan,Chelsea-Hudson Yards,744,False,0.505
+1010000,Manhattan,East Midtown-Turtle Bay,1747,False,0.2483
+1010100,Manhattan,Midtown South-Flatiron-Union Square,1683,False,0.5819
+1010200,Manhattan,Midtown-Times Square,214,False,0.3472
+1010300,Manhattan,Chelsea-Hudson Yards,2565,False,0.174
+1010400,Manhattan,Midtown-Times Square,830,False,0.2753
+1010601,Manhattan,East Midtown-Turtle Bay,7632,False,0.0975
+1010602,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,4812,False,0.1213
+1010801,Manhattan,East Midtown-Turtle Bay,3035,False,0.154
+1010802,Manhattan,East Midtown-Turtle Bay,4432,False,0.1072
+1010803,Manhattan,East Midtown-Turtle Bay,1335,False,0.0612
+1010900,Manhattan,Midtown-Times Square,251,False,0.2915
+1011000,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,7553,False,0.1451
+1011100,Manhattan,Chelsea-Hudson Yards,4540,False,0.4818
+1011201,Manhattan,Midtown-Times Square,919,False,0.2392
+1011202,Manhattan,Midtown-Times Square,491,False,0.1489
+1011203,Manhattan,East Midtown-Turtle Bay,1206,False,0.1552
+1011300,Manhattan,Midtown-Times Square,107,False,0.8296
+1011401,Manhattan,Upper East Side-Carnegie Hill,1217,False,0.2702
+1011402,Manhattan,Upper East Side-Carnegie Hill,2239,False,0.1226
+1011500,Manhattan,Hell's Kitchen,3367,False,0.5904
+1011600,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,3782,False,0.3658
+1011700,Manhattan,Chelsea-Hudson Yards,4900,False,0.2647
+1011800,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,9567,False,0.2594
+1011900,Manhattan,Midtown-Times Square,1152,False,0.7897
+1012000,Manhattan,Upper East Side-Carnegie Hill,3013,False,0.247
+1012101,Manhattan,Hell's Kitchen,2899,False,0.804
+1012102,Manhattan,Hell's Kitchen,5053,False,0.8629
+1012200,Manhattan,Upper East Side-Carnegie Hill,2986,False,0.101
+1012400,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,10249,False,0.3843
+1012500,Manhattan,Midtown-Times Square,2427,False,0.4204
+1012601,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,7106,False,0.1797
+1012602,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,4847,False,0.135
+1012700,Manhattan,Hell's Kitchen,7298,False,0.386
+1012800,Manhattan,Upper East Side-Carnegie Hill,5574,False,0.321
+1012901,Manhattan,Hell's Kitchen,7025,False,0.1713
+1012902,Manhattan,Hell's Kitchen,2374,False,0.7416
+1013000,Manhattan,Upper East Side-Carnegie Hill,3595,False,0.1892
+1013100,Manhattan,Midtown-Times Square,2780,False,0.4834
+1013201,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,2496,False,0.2592
+1013202,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,3603,False,0.4782
+1013203,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,4452,False,0.4113
+1013300,Manhattan,Hell's Kitchen,6471,False,0.4537
+1013400,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,11272,False,0.1415
+1013501,Manhattan,Hell's Kitchen,4936,False,0.4273
+1013502,Manhattan,Hell's Kitchen,5543,False,0.8019
+1013601,Manhattan,Upper East Side-Yorkville,1714,False,0.2092
+1013602,Manhattan,Upper East Side-Yorkville,6756,False,0.2953
+1013603,Manhattan,Upper East Side-Yorkville,4069,False,0.1143
+1013604,Manhattan,Upper East Side-Yorkville,4042,False,0.2006
+1013700,Manhattan,Midtown-Times Square,6579,False,0.416
+1013800,Manhattan,Upper East Side-Yorkville,12879,False,0.3529
+1013900,Manhattan,Hell's Kitchen,10203,False,0.4963
+1014000,Manhattan,Upper East Side-Carnegie Hill,7461,False,0.2736
+1014200,Manhattan,Upper East Side-Carnegie Hill,4747,False,0.3223
+1014300,Manhattan,Central Park,0,True,0.0
+1014401,Manhattan,Upper East Side-Yorkville,4644,False,0.1179
+1014402,Manhattan,Upper East Side-Yorkville,7028,False,0.2153
+1014500,Manhattan,Upper West Side-Lincoln Square,6401,False,0.5151
+1014601,Manhattan,Upper East Side-Yorkville,4312,False,0.3558
+1014602,Manhattan,Upper East Side-Yorkville,7878,False,0.2639
+1014700,Manhattan,Upper West Side-Lincoln Square,3041,False,0.1204
+1014801,Manhattan,Upper East Side-Carnegie Hill,2751,False,0.3468
+1014802,Manhattan,Upper East Side-Carnegie Hill,6615,False,0.4126
+1014900,Manhattan,Upper West Side-Lincoln Square,5412,False,0.3259
+1015001,Manhattan,Upper East Side-Carnegie Hill,2001,False,0.1483
+1015002,Manhattan,Upper East Side-Carnegie Hill,4707,False,0.1574
+1015101,Manhattan,Upper West Side-Lincoln Square,3747,False,0.7235
+1015102,Manhattan,Upper West Side-Lincoln Square,7426,False,0.4845
+1015200,Manhattan,Upper East Side-Yorkville,8122,False,0.6857
+1015301,Manhattan,Upper West Side-Lincoln Square,4450,False,0.1457
+1015302,Manhattan,Upper West Side-Lincoln Square,5431,False,0.3324
+1015401,Manhattan,Upper East Side-Yorkville,5071,False,0.1622
+1015402,Manhattan,Upper East Side-Yorkville,3579,False,0.0498
+1015403,Manhattan,Upper East Side-Yorkville,5211,False,0.4875
+1015501,Manhattan,Upper West Side-Lincoln Square,5197,False,0.0538
+1015502,Manhattan,Upper West Side-Lincoln Square,5095,False,0.3238
+1015601,Manhattan,Upper East Side-Yorkville,5170,False,0.4611
+1015602,Manhattan,East Harlem (South),2193,False,0.5727
+1015700,Manhattan,Upper West Side-Lincoln Square,10447,False,0.2641
+1015801,Manhattan,Upper East Side-Carnegie Hill,4877,False,0.2704
+1015802,Manhattan,East Harlem (South),4284,False,0.6237
+1015900,Manhattan,Upper West Side-Lincoln Square,8606,False,0.2339
+1016001,Manhattan,Upper East Side-Carnegie Hill,3127,False,0.1234
+1016002,Manhattan,East Harlem (South),3522,False,0.5621
+1016100,Manhattan,Upper West Side (Central),6544,False,0.2584
+1016200,Manhattan,East Harlem (South),9066,False,0.9591
+1016300,Manhattan,Upper West Side (Central),7575,False,0.2556
+1016400,Manhattan,East Harlem (South),8042,False,0.8973
+1016500,Manhattan,Upper West Side (Central),7431,False,0.3263
+1016600,Manhattan,East Harlem (South),5752,False,0.8715
+1016700,Manhattan,Upper West Side (Central),6966,False,0.1263
+1016800,Manhattan,East Harlem (South),5110,False,0.9836
+1016900,Manhattan,Upper West Side (Central),7984,False,0.3767
+1017000,Manhattan,East Harlem (South),8968,False,0.9416
+1017100,Manhattan,Upper West Side (Central),9517,False,0.1894
+1017200,Manhattan,East Harlem (South),5110,False,0.9344
+1017300,Manhattan,Upper West Side (Central),8867,False,0.4855
+1017401,Manhattan,East Harlem (South),4967,False,0.9464
+1017402,Manhattan,East Harlem (South),2759,False,0.7557
+1017500,Manhattan,Upper West Side (Central),10628,False,0.4206
+1017700,Manhattan,Upper West Side (Central),10581,False,0.51
+1017800,Manhattan,East Harlem (North),4087,False,0.8659
+1017900,Manhattan,Upper West Side (Central),9116,False,0.4923
+1018000,Manhattan,East Harlem (North),7048,False,0.9287
+1018100,Manhattan,Upper West Side (Central),9064,False,0.4527
+1018200,Manhattan,East Harlem (North),7212,False,0.9692
+1018300,Manhattan,Upper West Side (Central),8578,False,0.5655
+1018400,Manhattan,East Harlem (North),7846,False,0.9694
+1018500,Manhattan,Upper West Side-Manhattan Valley,5155,False,0.2818
+1018600,Manhattan,Harlem (South),6074,False,0.9471
+1018700,Manhattan,Upper West Side-Manhattan Valley,9874,False,0.3364
+1018800,Manhattan,East Harlem (North),4955,False,0.9032
+1018900,Manhattan,Upper West Side-Manhattan Valley,11245,False,0.9759
+1019000,Manhattan,Harlem (South),3722,False,0.6986
+1019100,Manhattan,Upper West Side-Manhattan Valley,8888,False,0.6553
+1019200,Manhattan,East Harlem (North),4247,False,0.9663
+1019300,Manhattan,Upper West Side-Manhattan Valley,10614,False,0.8195
+1019400,Manhattan,East Harlem (North),6475,False,0.9639
+1019500,Manhattan,Upper West Side-Manhattan Valley,7766,False,0.6849
+1019600,Manhattan,East Harlem (North),3910,False,0.9237
+1019701,Manhattan,Morningside Heights,879,False,0.5233
+1019702,Manhattan,Harlem (South),3074,False,0.6899
+1019800,Manhattan,East Harlem (North),2499,False,0.668
+1019900,Manhattan,Morningside Heights,8876,False,0.3968
+1020000,Manhattan,Harlem (South),3233,False,0.7036
+1020101,Manhattan,Morningside Heights,1859,False,0.2987
+1020102,Manhattan,Harlem (South),4125,False,0.6785
+1020300,Manhattan,Morningside Heights,4036,False,0.5931
+1020500,Manhattan,Morningside Heights,5633,False,0.3523
+1020600,Manhattan,East Harlem (North),3749,False,0.7884
+1020701,Manhattan,Morningside Heights,2870,False,0.3619
+1020800,Manhattan,Harlem (North),5714,False,0.6241
+1020901,Manhattan,Morningside Heights,3674,False,0.8981
+1021000,Manhattan,East Harlem (North),7179,False,0.8608
+1021100,Manhattan,Morningside Heights,10519,False,0.6551
+1021200,Manhattan,Harlem (North),4219,False,0.8049
+1021303,Manhattan,Manhattanville-West Harlem,6553,False,0.9274
+1021400,Manhattan,Harlem (North),3034,False,0.6269
+1021500,Manhattan,Harlem (North),4136,False,0.8222
+1021600,Manhattan,Harlem (South),9341,False,0.7867
+1021703,Manhattan,Manhattanville-West Harlem,0,False,0.0008
+1021800,Manhattan,Harlem (South),5980,False,0.6334
+1021900,Manhattan,Manhattanville-West Harlem,6422,False,0.9622
+1022000,Manhattan,Harlem (South),6550,False,0.6165
+1022102,Manhattan,Harlem (North),2670,False,0.3832
+1022200,Manhattan,Harlem (South),3645,False,0.7408
+1022301,Manhattan,Manhattanville-West Harlem,7779,False,0.8308
+1022302,Manhattan,Manhattanville-West Harlem,3093,False,0.8986
+1022400,Manhattan,Harlem (North),7671,False,0.9133
+1022500,Manhattan,Hamilton Heights-Sugar Hill,11105,False,0.8928
+1022600,Manhattan,Harlem (North),5386,False,0.8353
+1022700,Manhattan,Hamilton Heights-Sugar Hill,5239,False,0.9064
+1022800,Manhattan,Harlem (North),6185,False,0.8446
+1022900,Manhattan,Hamilton Heights-Sugar Hill,9265,False,0.8865
+1023000,Manhattan,Harlem (North),9067,False,0.9295
+1023100,Manhattan,Hamilton Heights-Sugar Hill,6900,False,0.8732
+1023200,Manhattan,Harlem (North),9167,False,0.9755
+1023300,Manhattan,Hamilton Heights-Sugar Hill,7460,False,0.8156
+1023400,Manhattan,Harlem (North),5005,False,0.8277
+1023501,Manhattan,Hamilton Heights-Sugar Hill,7298,False,0.768
+1023502,Manhattan,Harlem (North),1716,False,0.8639
+1023600,Manhattan,Harlem (North),7871,False,0.8239
+1023700,Manhattan,Hamilton Heights-Sugar Hill,6328,False,0.8079
+1023802,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,5637,False,0.7254
+1023803,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,3483,False,0.6182
+1023804,Manhattan,Upper East Side-Lenox Hill-Roosevelt Island,3035,False,0.4145
+1023900,Manhattan,Washington Heights (South),3433,False,0.965
+1024000,Manhattan,Randall's Island,1845,True,0.0
+1024100,Manhattan,Washington Heights (South),8424,False,0.9508
+1024200,Manhattan,East Harlem (North),5513,False,0.9806
+1024301,Manhattan,Washington Heights (South),5083,False,0.8998
+1024302,Manhattan,Harlem (North),7183,False,0.9848
+1024500,Manhattan,Washington Heights (South),15041,False,0.9521
+1024700,Manhattan,Washington Heights (South),6632,False,0.814
+1024900,Manhattan,Washington Heights (South),1006,False,0.8623
+1025100,Manhattan,Washington Heights (South),2724,False,0.9766
+1025300,Manhattan,Washington Heights (South),11488,False,0.9317
+1025500,Manhattan,Washington Heights (South),5809,False,0.85
+1025700,Manhattan,Harlem (South),5030,False,0.5068
+1025900,Manhattan,Harlem (North),4033,False,0.6674
+1026100,Manhattan,Washington Heights (South),13217,False,0.9662
+1026300,Manhattan,Washington Heights (South),9690,False,0.9135
+1026500,Manhattan,Washington Heights (North),8907,False,0.6942
+1026700,Manhattan,Washington Heights (North),2119,False,0.7986
+1026900,Manhattan,Washington Heights (North),9464,False,0.9932
+1027100,Manhattan,Washington Heights (North),9126,False,0.7828
+1027300,Manhattan,Washington Heights (North),7620,False,0.4168
+1027500,Manhattan,Washington Heights (North),3074,False,0.4334
+1027700,Manhattan,Washington Heights (North),6603,False,0.9954
+1027900,Manhattan,Washington Heights (North),11410,False,0.9268
+1028100,Manhattan,Washington Heights (North),3361,False,0.4453
+1028300,Manhattan,Washington Heights (North),8463,False,0.8289
+1028500,Manhattan,Washington Heights (North),8799,False,0.9456
+1028700,Manhattan,Washington Heights (North),4580,False,0.8277
+1029100,Manhattan,Inwood,12476,False,0.9017
+1029300,Manhattan,Inwood,10138,False,0.9044
+1029500,Manhattan,Inwood,8064,False,0.6914
+1029700,Manhattan,Inwood Hill Park,21,True,0.0
+1029900,Manhattan,Inwood,3757,False,0.9603
+1030300,Manhattan,Inwood,4393,False,0.7579
+1030700,Manhattan,Inwood,4072,False,0.3177
+1030900,Manhattan,Kingsbridge-Marble Hill,11753,False,0.9625
+1031100,Manhattan,Highbridge Park,0,True,0.0
+1031703,Manhattan,Financial District-Battery Park City,6419,False,0.2276
+1031704,Manhattan,Financial District-Battery Park City,10558,False,0.1135
+1031900,Manhattan,The Battery-Governors Island-Ellis Island-Liberty Island,0,True,0.0
+2000100,Bronx,Rikers Island,6661,True,0.0
+2000200,Bronx,Soundview-Clason Point,4453,False,0.8534
+2000400,Bronx,Soundview-Clason Point,6000,False,0.5628
+2001600,Bronx,Soundview-Clason Point,6038,False,0.9681
+2001901,Bronx,Mott Haven-Port Morris,2168,False,0.891
+2001902,Bronx,Mott Haven-Port Morris,1399,False,0.95
+2001903,Bronx,Mott Haven-Port Morris,0,True,0.0
+2001904,Bronx,North & South Brother Islands,0,True,0.0
+2002001,Bronx,Soundview-Clason Point,4694,False,0.9555
+2002002,Bronx,Soundview-Clason Point,4274,False,0.8817
+2002300,Bronx,Mott Haven-Port Morris,4465,False,0.9981
+2002400,Bronx,Soundview Park,0,True,0.0
+2002500,Bronx,Mott Haven-Port Morris,5662,False,0.9933
+2002701,Bronx,Mott Haven-Port Morris,2938,False,0.9996
+2002702,Bronx,Mott Haven-Port Morris,4413,False,0.9958
+2002800,Bronx,Soundview-Bruckner-Bronx River,5372,False,0.5889
+2003100,Bronx,Mott Haven-Port Morris,2165,False,0.885
+2003300,Bronx,Mott Haven-Port Morris,3339,False,0.9797
+2003500,Bronx,Mott Haven-Port Morris,3880,False,0.9682
+2003700,Bronx,Mott Haven-Port Morris,277,False,0.7332
+2003800,Bronx,Soundview-Clason Point,1313,False,0.8779
+2003900,Bronx,Mott Haven-Port Morris,6710,False,0.9914
+2004001,Bronx,Castle Hill-Unionport,1574,False,0.8137
+2004100,Bronx,Mott Haven-Port Morris,5798,False,0.9798
+2004200,Bronx,Soundview-Clason Point,7803,False,0.7821
+2004300,Bronx,Mott Haven-Port Morris,5527,False,0.9787
+2004400,Bronx,Soundview-Bruckner-Bronx River,4551,False,0.9987
+2004600,Bronx,Soundview-Clason Point,1826,False,0.9992
+2004800,Bronx,Soundview-Bruckner-Bronx River,4464,False,0.9829
+2005001,Bronx,Soundview-Bruckner-Bronx River,4304,False,0.9964
+2005002,Bronx,Soundview-Bruckner-Bronx River,6393,False,0.9922
+2005100,Bronx,Mott Haven-Port Morris,6087,False,0.9888
+2005200,Bronx,Soundview-Bruckner-Bronx River,1833,False,0.8654
+2005300,Bronx,University Heights (South)-Morris Heights,5472,False,0.962
+2005400,Bronx,Soundview-Bruckner-Bronx River,5638,False,0.9658
+2005600,Bronx,Soundview-Bruckner-Bronx River,2168,False,0.9414
+2005902,Bronx,Concourse-Concourse Village,2730,False,0.9182
+2006000,Bronx,West Farms,1295,False,0.8863
+2006100,Bronx,Concourse-Concourse Village,3955,False,0.6239
+2006200,Bronx,Soundview-Bruckner-Bronx River,6710,False,0.9975
+2006301,Bronx,Concourse-Concourse Village,5521,False,0.9525
+2006302,Bronx,Yankee Stadium-Macombs Dam Park,0,True,0.0
+2006400,Bronx,Soundview-Bruckner-Bronx River,4061,False,0.9863
+2006500,Bronx,Melrose,5681,False,0.989
+2006700,Bronx,Melrose,6993,False,0.9897
+2006800,Bronx,Soundview-Bruckner-Bronx River,2765,False,0.9633
+2006900,Bronx,Melrose,7255,False,0.9713
+2007000,Bronx,Soundview-Bruckner-Bronx River,4235,False,0.8996
+2007100,Bronx,Melrose,2827,False,0.9498
+2007200,Bronx,Castle Hill-Unionport,6430,False,0.9441
+2007300,Bronx,Melrose,4301,False,0.9817
+2007400,Bronx,Castle Hill-Unionport,3078,False,0.8311
+2007500,Bronx,Melrose,6295,False,0.9667
+2007600,Bronx,Soundview-Bruckner-Bronx River,5293,False,0.9386
+2007700,Bronx,Melrose,2165,False,0.9597
+2007800,Bronx,Castle Hill-Unionport,6301,False,0.9215
+2007900,Bronx,Melrose,7157,False,0.9903
+2008300,Bronx,Longwood,6121,False,0.9646
+2008400,Bronx,Castle Hill-Unionport,3290,False,0.6998
+2008500,Bronx,Longwood,5706,False,0.9816
+2008600,Bronx,Castle Hill-Unionport,4134,False,0.9217
+2008700,Bronx,Longwood,6328,False,0.9909
+2008900,Bronx,Hunts Point,3197,False,0.9804
+2009000,Bronx,Castle Hill-Unionport,3693,False,0.9458
+2009200,Bronx,Castle Hill-Unionport,6122,False,0.8867
+2009301,Bronx,Hunts Point,4928,False,0.9871
+2009302,Bronx,Hunts Point,566,True,0.0
+2009600,Bronx,Westchester Square,2762,False,0.9673
+2009800,Bronx,Castle Hill-Unionport,4818,False,0.8836
+2011000,Bronx,Ferry Point Park-St. Raymond Cemetery,0,True,0.0
+2011502,Bronx,Hunts Point,4210,False,0.9741
+2011701,Bronx,Hunts Point,1608,False,0.9985
+2011702,Bronx,Hunts Point,0,True,0.0
+2011800,Bronx,Throgs Neck-Schuylerville,6041,False,0.4567
+2011900,Bronx,Longwood,6193,False,0.9802
+2012101,Bronx,Crotona Park East,3267,False,0.9941
+2012102,Bronx,Longwood,1463,False,0.9726
+2012300,Bronx,Crotona Park East,4582,False,0.9066
+2012500,Bronx,Crotona Park East,4014,False,0.9538
+2012701,Bronx,Longwood,2207,False,0.9443
+2012901,Bronx,Longwood,4961,False,0.9945
+2013000,Bronx,Throgs Neck-Schuylerville,1297,False,0.3225
+2013100,Bronx,Longwood,5252,False,0.9701
+2013200,Bronx,Throgs Neck-Schuylerville,7288,False,0.3995
+2013300,Bronx,Morrisania,6236,False,0.9854
+2013500,Bronx,Morrisania,3492,False,0.9395
+2013800,Bronx,Throgs Neck-Schuylerville,3077,False,0.7212
+2014100,Bronx,Morrisania,6384,False,0.9616
+2014300,Bronx,Concourse-Concourse Village,1579,False,0.9823
+2014400,Bronx,Throgs Neck-Schuylerville,5781,False,0.9652
+2014500,Bronx,Claremont Village-Claremont (East),7002,False,0.9956
+2014701,Bronx,Claremont Village-Claremont (East),5864,False,0.9724
+2014702,Bronx,Claremont Village-Claremont (East),5157,False,0.935
+2014900,Bronx,Morrisania,4708,False,0.9979
+2015100,Bronx,Morrisania,5311,False,0.9983
+2015200,Bronx,Throgs Neck-Schuylerville,2565,False,0.5469
+2015300,Bronx,Crotona Park East,4226,False,0.9563
+2015500,Bronx,Crotona Park East,3089,False,0.9627
+2015700,Bronx,Crotona Park East,5155,False,0.9717
+2015800,Bronx,Throgs Neck-Schuylerville,1423,False,0.7347
+2015900,Bronx,Longwood,2164,False,0.9186
+2016000,Bronx,Throgs Neck-Schuylerville,3891,False,0.638
+2016100,Bronx,Crotona Park East,4787,False,0.9882
+2016200,Bronx,Throgs Neck-Schuylerville,1712,False,0.715
+2016300,Bronx,Crotona Park,0,True,0.0
+2016400,Bronx,Throgs Neck-Schuylerville,1074,False,0.733
+2016500,Bronx,Claremont Village-Claremont (East),1074,False,0.9696
+2016600,Bronx,Throgs Neck-Schuylerville,2397,False,0.6619
+2016700,Bronx,Claremont Village-Claremont (East),3822,False,0.9971
+2016900,Bronx,Claremont Village-Claremont (East),1729,False,0.9643
+2017100,Bronx,Claremont Park,0,True,0.0
+2017300,Bronx,Concourse-Concourse Village,6373,False,0.9833
+2017500,Bronx,Concourse-Concourse Village,6768,False,0.9772
+2017701,Bronx,Concourse-Concourse Village,4554,False,0.9939
+2017702,Bronx,Mount Eden-Claremont (West),5412,False,0.9846
+2017901,Bronx,Concourse-Concourse Village,4751,False,0.9875
+2017902,Bronx,Mount Eden-Claremont (West),4138,False,0.9631
+2018101,Bronx,Concourse-Concourse Village,3502,False,0.9825
+2018102,Bronx,Concourse-Concourse Village,5695,False,0.9907
+2018301,Bronx,Concourse-Concourse Village,4657,False,0.9188
+2018302,Bronx,Concourse-Concourse Village,3546,False,0.9169
+2018400,Bronx,Throgs Neck-Schuylerville,4057,False,0.6554
+2018501,Bronx,Morrisania,3069,False,0.9355
+2018502,Bronx,Morrisania,6503,False,0.996
+2018900,Bronx,Highbridge,8311,False,0.9842
+2019300,Bronx,Highbridge,7126,False,0.9688
+2019400,Bronx,Throgs Neck-Schuylerville,2162,False,0.8247
+2019500,Bronx,Concourse-Concourse Village,7766,False,0.985
+2019700,Bronx,Concourse-Concourse Village,7479,False,0.973
+2019900,Bronx,Highbridge,7899,False,0.9779
+2020000,Bronx,Westchester Square,5147,False,0.9608
+2020100,Bronx,Highbridge,3772,False,0.9876
+2020200,Bronx,Westchester Square,2372,False,0.9125
+2020400,Bronx,Westchester Square,3431,False,0.9519
+2020501,Bronx,University Heights (South)-Morris Heights,7267,False,0.9918
+2020502,Bronx,University Heights (South)-Morris Heights,2515,False,0.9749
+2020601,Bronx,Westchester Square,2425,False,0.9036
+2020900,Bronx,Mount Eden-Claremont (West),4997,False,0.9582
+2021001,Bronx,Parkchester,8111,False,0.8874
+2021002,Bronx,Parkchester,8192,False,0.8431
+2021100,Bronx,Highbridge,6036,False,0.9859
+2021200,Bronx,Parkchester,5157,False,0.7847
+2021301,Bronx,University Heights (South)-Morris Heights,1397,False,0.915
+2021302,Bronx,Mount Eden-Claremont (West),5865,False,0.9943
+2021501,Bronx,University Heights (South)-Morris Heights,4445,False,0.9679
+2021502,Bronx,University Heights (South)-Morris Heights,6772,False,0.9821
+2021601,Bronx,Soundview-Bruckner-Bronx River,4625,False,0.926
+2021602,Bronx,Parkchester,6195,False,0.8062
+2021700,Bronx,University Heights (South)-Morris Heights,5220,False,0.9838
+2021800,Bronx,Soundview-Bruckner-Bronx River,6154,False,0.922
+2021900,Bronx,Mount Eden-Claremont (West),963,False,0.9901
+2022000,Bronx,West Farms,1917,False,0.9937
+2022101,Bronx,Mount Eden-Claremont (West),4030,False,0.9418
+2022102,Bronx,Mount Eden-Claremont (West),5995,False,0.9951
+2022200,Bronx,Parkchester,3169,False,0.9412
+2022300,Bronx,Mount Eden-Claremont (West),5553,False,0.9855
+2022401,Bronx,Pelham Parkway-Van Nest,2517,False,0.9323
+2022403,Bronx,Pelham Parkway-Van Nest,3061,False,0.7954
+2022404,Bronx,Pelham Parkway-Van Nest,4736,False,0.9137
+2022500,Bronx,Mount Eden-Claremont (West),8818,False,0.9873
+2022701,Bronx,Mount Hope,4831,False,0.9994
+2022702,Bronx,Mount Eden-Claremont (West),1451,False,0.9234
+2022703,Bronx,Mount Eden-Claremont (West),1991,False,0.9283
+2022800,Bronx,Pelham Parkway-Van Nest,6207,False,0.8498
+2022901,Bronx,Mount Hope,5530,False,0.9791
+2022902,Bronx,Mount Eden-Claremont (West),3710,False,0.9916
+2023000,Bronx,Pelham Parkway-Van Nest,2963,False,0.8266
+2023100,Bronx,Mount Hope,1696,False,0.9949
+2023200,Bronx,Pelham Parkway-Van Nest,2517,False,0.9715
+2023301,Bronx,Mount Hope,4177,False,0.988
+2023302,Bronx,Mount Hope,3982,False,0.9899
+2023501,Bronx,Mount Hope,3325,False,0.9675
+2023502,Bronx,Mount Hope,4628,False,0.9677
+2023600,Bronx,Pelham Parkway-Van Nest,1602,False,0.954
+2023702,Bronx,Fordham Heights,1333,False,0.9814
+2023703,Bronx,Fordham Heights,5493,False,0.9977
+2023704,Bronx,Fordham Heights,3821,False,0.997
+2023800,Bronx,Pelham Parkway-Van Nest,2480,False,0.7739
+2023900,Bronx,Fordham Heights,8489,False,0.9966
+2024000,Bronx,Pelham Parkway-Van Nest,4618,False,0.9108
+2024100,Bronx,Mount Hope,6921,False,0.9764
+2024300,Bronx,University Heights (South)-Morris Heights,5575,False,0.9892
+2024400,Bronx,Morris Park,2512,False,0.6526
+2024501,Bronx,University Heights (South)-Morris Heights,4475,False,1.0
+2024502,Bronx,University Heights (South)-Morris Heights,3848,False,0.9686
+2024600,Bronx,Morris Park,2065,False,0.7115
+2024700,Bronx,University Heights (South)-Morris Heights,1967,False,0.9298
+2024800,Bronx,Morris Park,3370,False,0.865
+2024900,Bronx,University Heights (South)-Morris Heights,0,True,0.0
+2025000,Bronx,Morris Park,2601,False,0.6089
+2025100,Bronx,University Heights (South)-Morris Heights,6462,False,0.966
+2025200,Bronx,Morris Park,2561,False,0.7935
+2025300,Bronx,University Heights (North)-Fordham,6313,False,0.981
+2025400,Bronx,Morris Park,2183,False,0.8232
+2025500,Bronx,University Heights (North)-Fordham,7728,False,0.9905
+2025600,Bronx,Morris Park,1464,False,0.9367
+2025700,Bronx,University Heights (North)-Fordham,1793,False,0.8758
+2026100,Bronx,University Heights (North)-Fordham,2114,False,0.7188
+2026300,Bronx,University Heights (North)-Fordham,7124,False,0.9973
+2026400,Bronx,Throgs Neck-Schuylerville,6643,False,0.7404
+2026500,Bronx,University Heights (North)-Fordham,7505,False,0.9947
+2026601,Bronx,Pelham Bay-Country Club-City Island,3305,False,0.7887
+2026602,Bronx,Pelham Bay-Country Club-City Island,5033,False,0.8405
+2026701,Bronx,Kingsbridge Heights-Van Cortlandt Village,3639,False,0.9409
+2026702,Bronx,Kingsbridge Heights-Van Cortlandt Village,8183,False,0.9665
+2026900,Bronx,University Heights (North)-Fordham,4072,False,0.9304
+2027300,Bronx,Kingsbridge Heights-Van Cortlandt Village,7798,False,0.9844
+2027401,Bronx,Pelham Bay-Country Club-City Island,5148,False,0.4372
+2027402,Bronx,Pelham Bay-Country Club-City Island,3611,False,0.6142
+2027600,Bronx,Pelham Bay Park,52,False,0.2643
+2027700,Bronx,Kingsbridge Heights-Van Cortlandt Village,4338,False,0.97
+2027900,Bronx,Kingsbridge Heights-Van Cortlandt Village,8486,False,0.9488
+2028100,Bronx,Kingsbridge Heights-Van Cortlandt Village,3757,False,0.6996
+2028300,Bronx,Kingsbridge-Marble Hill,2841,False,0.9561
+2028400,Bronx,Hutchinson Metro Center,544,True,0.0
+2028500,Bronx,Kingsbridge-Marble Hill,3763,False,0.5079
+2028600,Bronx,Morris Park,960,False,0.3255
+2028700,Bronx,Kingsbridge-Marble Hill,3565,False,0.7667
+2028800,Bronx,Morris Park,3144,False,0.6929
+2028900,Bronx,Kingsbridge-Marble Hill,4530,False,0.9865
+2029301,Bronx,Riverdale-Spuyten Duyvil,1794,False,0.3396
+2029302,Bronx,Riverdale-Spuyten Duyvil,6043,False,0.5803
+2029500,Bronx,Riverdale-Spuyten Duyvil,4484,False,0.667
+2029600,Bronx,Morris Park,1947,False,0.8064
+2029700,Bronx,Riverdale-Spuyten Duyvil,4122,False,0.7522
+2030000,Bronx,Pelham Bay-Country Club-City Island,6612,False,0.7958
+2030100,Bronx,Riverdale-Spuyten Duyvil,1578,False,0.5296
+2030201,Bronx,Co-op City,3912,False,0.7193
+2030202,Bronx,Co-op City,5261,False,0.7891
+2030701,Bronx,Riverdale-Spuyten Duyvil,5718,False,0.2396
+2030900,Bronx,Riverdale-Spuyten Duyvil,4480,False,0.6982
+2031000,Bronx,Pelham Gardens,4507,False,0.4965
+2031200,Bronx,Pelham Gardens,1874,False,0.5522
+2031400,Bronx,Pelham Gardens,2272,False,0.7045
+2031600,Bronx,Pelham Gardens,1965,False,0.6528
+2031800,Bronx,Pelham Gardens,2149,False,0.5651
+2031900,Bronx,Riverdale-Spuyten Duyvil,211,True,0.0
+2032300,Bronx,Riverdale-Spuyten Duyvil,4789,False,0.4585
+2032400,Bronx,Allerton,3326,False,0.9517
+2032600,Bronx,Pelham Gardens,3643,False,0.7435
+2032800,Bronx,Allerton,4140,False,0.9593
+2033000,Bronx,Allerton,5575,False,0.9179
+2033201,Bronx,Allerton,5334,False,0.9612
+2033202,Bronx,Allerton,3775,False,0.9711
+2033400,Bronx,Bronx Park,15,False,0.5383
+2033500,Bronx,Riverdale-Spuyten Duyvil,2158,False,0.4862
+2033601,Bronx,Allerton,4925,False,0.946
+2033602,Bronx,Williamsbridge-Olinville,1356,False,0.5855
+2033700,Bronx,Riverdale-Spuyten Duyvil,2644,False,0.6233
+2033801,Bronx,Allerton,2256,False,0.8281
+2033802,Bronx,Williamsbridge-Olinville,1713,False,0.9572
+2034000,Bronx,Allerton,5775,False,0.9161
+2034200,Bronx,Allerton,1665,False,0.7532
+2034300,Bronx,Riverdale-Spuyten Duyvil,1899,False,0.7114
+2034400,Bronx,Pelham Gardens,2165,False,0.8068
+2034500,Bronx,Riverdale-Spuyten Duyvil,3645,False,0.7414
+2034800,Bronx,Pelham Gardens,6196,False,0.8427
+2035000,Bronx,Pelham Gardens,2207,False,0.5459
+2035100,Bronx,Riverdale-Spuyten Duyvil,3744,False,0.6598
+2035600,Bronx,Eastchester-Edenwald-Baychester,2206,False,0.4681
+2035800,Bronx,Eastchester-Edenwald-Baychester,8758,False,0.752
+2035900,Bronx,West Farms,2445,False,0.9911
+2036000,Bronx,Pelham Gardens,3337,False,0.7279
+2036100,Bronx,West Farms,5756,False,0.98
+2036300,Bronx,West Farms,7220,False,0.992
+2036400,Bronx,Eastchester-Edenwald-Baychester,2641,False,0.7534
+2036501,Bronx,Tremont,4234,False,0.9989
+2036502,Bronx,Tremont,2502,False,0.9867
+2036700,Bronx,Tremont,2198,False,0.9578
+2036800,Bronx,Williamsbridge-Olinville,2365,False,0.9393
+2036901,Bronx,Tremont,2151,False,0.9757
+2036902,Bronx,Tremont,2212,False,0.9895
+2037000,Bronx,Williamsbridge-Olinville,2479,False,0.7429
+2037100,Bronx,Tremont,4176,False,0.9852
+2037200,Bronx,Williamsbridge-Olinville,2142,False,0.9002
+2037300,Bronx,Tremont,6697,False,0.9962
+2037400,Bronx,Williamsbridge-Olinville,3968,False,0.9361
+2037504,Bronx,Tremont,3641,False,0.9812
+2037600,Bronx,Williamsbridge-Olinville,2071,False,0.9148
+2037800,Bronx,Williamsbridge-Olinville,3147,False,0.969
+2037900,Bronx,Mount Hope,6137,False,0.9935
+2038000,Bronx,Williamsbridge-Olinville,5035,False,0.9321
+2038100,Bronx,Mount Hope,7707,False,0.9861
+2038200,Bronx,Williamsbridge-Olinville,3001,False,0.9315
+2038301,Bronx,Fordham Heights,5384,False,0.972
+2038303,Bronx,Fordham Heights,3775,False,0.9707
+2038304,Bronx,Belmont,2218,False,0.999
+2038500,Bronx,Belmont,5025,False,0.9894
+2038600,Bronx,Eastchester-Edenwald-Baychester,9240,False,0.8397
+2038700,Bronx,Belmont,3582,False,0.9768
+2038800,Bronx,Williamsbridge-Olinville,2881,False,0.9131
+2038900,Bronx,Belmont,5333,False,0.9544
+2039000,Bronx,Williamsbridge-Olinville,3108,False,0.8127
+2039100,Bronx,Belmont,7082,False,0.9618
+2039200,Bronx,Williamsbridge-Olinville,1717,False,0.9104
+2039300,Bronx,Belmont,8690,False,0.9913
+2039400,Bronx,Williamsbridge-Olinville,5254,False,0.9576
+2039500,Bronx,Tremont,4286,False,0.9924
+2039600,Bronx,Williamsbridge-Olinville,4522,False,0.9527
+2039700,Bronx,Belmont,3689,False,0.7207
+2039800,Bronx,Williamsbridge-Olinville,4209,False,0.6883
+2039901,Bronx,University Heights (North)-Fordham,5312,False,0.9835
+2039902,Bronx,Fordham Heights,5570,False,0.9762
+2040100,Bronx,University Heights (North)-Fordham,5086,False,0.984
+2040302,Bronx,Bedford Park,5331,False,0.9778
+2040303,Bronx,Bedford Park,4216,False,0.9926
+2040304,Bronx,Bedford Park,3641,False,0.9445
+2040400,Bronx,Williamsbridge-Olinville,3264,False,0.5891
+2040501,Bronx,Bedford Park,3959,False,0.9601
+2040502,Bronx,Bedford Park,7399,False,0.961
+2040600,Bronx,Williamsbridge-Olinville,3997,False,0.9049
+2040701,Bronx,Bedford Park,3136,False,0.9547
+2040702,Bronx,Bedford Park,7137,False,0.993
+2040800,Bronx,Williamsbridge-Olinville,4994,False,0.9405
+2040900,Bronx,Bedford Park,3272,False,0.8157
+2041100,Bronx,Bedford Park,3677,False,0.9559
+2041300,Bronx,Bedford Park,9110,False,0.9241
+2041400,Bronx,Wakefield-Woodlawn,5352,False,0.8456
+2041500,Bronx,Bedford Park,6089,False,0.9536
+2041800,Bronx,Wakefield-Woodlawn,3750,False,0.9082
+2041900,Bronx,Norwood,6229,False,0.9431
+2042000,Bronx,Wakefield-Woodlawn,4512,False,0.9743
+2042100,Bronx,Norwood,5845,False,0.9511
+2042200,Bronx,Wakefield-Woodlawn,2873,False,0.719
+2042300,Bronx,Norwood,4395,False,0.9359
+2042400,Bronx,Wakefield-Woodlawn,2512,False,0.8167
+2042500,Bronx,Norwood,6614,False,0.9397
+2042600,Bronx,Eastchester-Edenwald-Baychester,7223,False,0.5543
+2042800,Bronx,Wakefield-Woodlawn,2099,False,0.514
+2042901,Bronx,Norwood,3257,False,0.8941
+2042902,Bronx,Norwood,4165,False,0.9732
+2043000,Bronx,Wakefield-Woodlawn,3565,False,0.9059
+2043101,Bronx,Norwood,5844,False,0.9998
+2043102,Bronx,Norwood,5008,False,0.9785
+2043400,Bronx,Wakefield-Woodlawn,3880,False,0.8808
+2043501,Bronx,Williamsbridge-Olinville,1059,False,0.9325
+2043502,Bronx,Woodlawn Cemetery,0,True,0.0
+2043503,Bronx,Van Cortlandt Park,0,True,0.0
+2043600,Bronx,Wakefield-Woodlawn,2214,False,0.8545
+2044200,Bronx,Wakefield-Woodlawn,4122,False,0.9878
+2044400,Bronx,Wakefield-Woodlawn,4725,False,0.6037
+2044800,Bronx,Wakefield-Woodlawn,2231,False,0.6834
+2044901,Bronx,Wakefield-Woodlawn,1995,False,0.4138
+2044902,Bronx,Wakefield-Woodlawn,2160,False,0.6817
+2045101,Bronx,Wakefield-Woodlawn,1490,False,0.4014
+2045102,Bronx,Wakefield-Woodlawn,2159,False,0.4735
+2045600,Bronx,Eastchester-Edenwald-Baychester,3637,False,0.5564
+2045800,Bronx,Eastchester-Edenwald-Baychester,5381,False,0.9363
+2046000,Bronx,Eastchester-Edenwald-Baychester,3108,False,0.9504
+2046203,Bronx,Co-op City,7733,False,0.8842
+2046204,Bronx,Co-op City,6891,False,0.6667
+2046205,Bronx,Co-op City,3053,False,0.7138
+2046206,Bronx,Co-op City,4084,False,0.5303
+2046207,Bronx,Co-op City,6351,False,0.8937
+2046208,Bronx,Eastchester-Edenwald-Baychester,5879,False,0.7382
+2046209,Bronx,Eastchester-Edenwald-Baychester,5039,False,0.8304
+2048401,Bronx,Eastchester-Edenwald-Baychester,4213,False,0.6482
+2048402,Bronx,Eastchester-Edenwald-Baychester,0,True,0.0
+2050400,Bronx,Pelham Bay Park,0,True,0.0
+2051601,Bronx,Pelham Bay-Country Club-City Island,4417,False,0.545
+2051602,Bronx,Hart Island,0,True,0.0
+3000100,Brooklyn,Brooklyn Heights,4722,False,0.3432
+3000200,Brooklyn,Sunset Park (West),1160,False,0.83
+3000301,Brooklyn,Brooklyn Heights,3892,False,0.2565
+3000501,Brooklyn,Brooklyn Heights,4604,False,0.3776
+3000502,Brooklyn,Brooklyn Heights,2826,False,0.313
+3000700,Brooklyn,Brooklyn Heights,4044,False,0.2345
+3000900,Brooklyn,Brooklyn Heights,4687,False,0.1721
+3001100,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,1508,False,0.1008
+3001300,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,2028,False,0.3723
+3001501,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,5117,False,0.7361
+3001502,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,5074,False,0.5647
+3001801,Brooklyn,Sunset Park (West),2021,True,0.0
+3001802,Brooklyn,Sunset Park (West),0,True,0.0
+3001803,Brooklyn,Sunset Park (West),0,True,0.0
+3001804,Brooklyn,Sunset Park (West),0,True,0.0
+3002000,Brooklyn,Sunset Park (West),1845,False,0.9327
+3002100,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,5540,False,0.1843
+3002200,Brooklyn,Sunset Park (West),4083,False,0.9629
+3002300,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,4418,False,0.9831
+3002901,Brooklyn,Fort Greene,4370,False,0.9776
+3003000,Brooklyn,Bay Ridge,1736,False,0.4406
+3003101,Brooklyn,Fort Greene,3608,False,0.335
+3003102,Brooklyn,Fort Greene,0,True,0.0
+3003300,Brooklyn,Fort Greene,4630,False,0.2261
+3003400,Brooklyn,Bay Ridge,3582,False,0.6191
+3003500,Brooklyn,Fort Greene,2297,False,0.5579
+3003600,Brooklyn,Bay Ridge,3699,False,0.7549
+3003700,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,3220,False,0.3442
+3003800,Brooklyn,Bay Ridge,1512,False,0.5088
+3003900,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,2349,False,0.4117
+3004100,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,3535,False,0.3297
+3004300,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,3919,False,0.3272
+3004400,Brooklyn,Bay Ridge,2335,False,0.2892
+3004500,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,3614,False,0.127
+3004600,Brooklyn,Bay Ridge,1386,False,0.2885
+3004700,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,1912,False,0.2449
+3004900,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2833,False,0.4657
+3005000,Brooklyn,Bay Ridge,2405,False,0.1772
+3005100,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2967,False,0.1173
+3005201,Brooklyn,Bay Ridge,1659,False,0.8346
+3005202,Brooklyn,Bay Ridge,2734,False,0.3221
+3005301,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2334,False,0.5594
+3005302,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,91,False,0.2831
+3005303,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,0,True,0.0
+3005400,Brooklyn,Bay Ridge,3388,False,0.4668
+3005601,Brooklyn,Bay Ridge,2585,False,0.5096
+3005602,Brooklyn,Bay Ridge,1867,False,0.4932
+3005800,Brooklyn,Bay Ridge,3066,False,0.5549
+3005900,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,1234,False,0.5145
+3006000,Brooklyn,Bay Ridge,3516,False,0.6174
+3006200,Brooklyn,Bay Ridge,2536,False,0.6703
+3006300,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2284,False,0.2162
+3006400,Brooklyn,Bay Ridge,3264,False,0.7834
+3006500,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,6308,False,0.1493
+3006600,Brooklyn,Bay Ridge,3898,False,0.63
+3006700,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,4102,False,0.0977
+3006800,Brooklyn,Bay Ridge,4684,False,0.9165
+3006901,Brooklyn,Downtown Brooklyn-DUMBO-Boerum Hill,1838,False,0.0422
+3006902,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2157,False,0.3339
+3007000,Brooklyn,Bay Ridge,2632,False,0.3993
+3007100,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,4669,False,0.8975
+3007200,Brooklyn,Sunset Park (West),1844,False,0.9213
+3007400,Brooklyn,Sunset Park (West),5508,False,0.9494
+3007500,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,4811,False,0.1789
+3007600,Brooklyn,Sunset Park (West),5327,False,0.934
+3007700,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,6211,False,0.4444
+3007800,Brooklyn,Sunset Park (West),5053,False,0.8325
+3008000,Brooklyn,Sunset Park (West),3571,False,0.7606
+3008200,Brooklyn,Sunset Park (West),3780,False,0.8488
+3008400,Brooklyn,Sunset Park (West),3742,False,0.8871
+3008500,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,7412,False,0.9736
+3008600,Brooklyn,Sunset Park (Central),0,True,0.0
+3008800,Brooklyn,Sunset Park (Central),2531,False,0.6187
+3009001,Brooklyn,Sunset Park (Central),1388,False,0.8597
+3009002,Brooklyn,Sunset Park (East)-Borough Park (West),1392,False,0.7423
+3009201,Brooklyn,Sunset Park (Central),2182,False,0.799
+3009202,Brooklyn,Sunset Park (East)-Borough Park (West),3653,False,0.9255
+3009401,Brooklyn,Sunset Park (Central),2460,False,0.884
+3009402,Brooklyn,Sunset Park (East)-Borough Park (West),2970,False,0.8521
+3009600,Brooklyn,Sunset Park (Central),5822,False,0.8201
+3009800,Brooklyn,Sunset Park (Central),6364,False,0.876
+3010000,Brooklyn,Sunset Park (Central),5434,False,0.8813
+3010100,Brooklyn,Sunset Park (West),4393,False,0.7066
+3010200,Brooklyn,Sunset Park (Central),5025,False,0.8703
+3010401,Brooklyn,Sunset Park (Central),2411,False,0.9177
+3010402,Brooklyn,Sunset Park (East)-Borough Park (West),2207,False,0.7886
+3010601,Brooklyn,Sunset Park (Central),2773,False,0.7325
+3010602,Brooklyn,Sunset Park (East)-Borough Park (West),2185,False,0.7075
+3010801,Brooklyn,Sunset Park (Central),1895,False,0.8165
+3010802,Brooklyn,Sunset Park (East)-Borough Park (West),2413,False,0.9565
+3011000,Brooklyn,Sunset Park (East)-Borough Park (West),2490,False,0.8066
+3011200,Brooklyn,Sunset Park (East)-Borough Park (West),6274,False,0.9369
+3011400,Brooklyn,Sunset Park (East)-Borough Park (West),3709,False,0.9549
+3011600,Brooklyn,Sunset Park (East)-Borough Park (West),3480,False,0.8884
+3011700,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,2961,False,0.5222
+3011800,Brooklyn,Sunset Park (Central),1965,False,0.8812
+3011901,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,1382,False,0.5811
+3011902,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,0,True,0.0
+3012000,Brooklyn,Dyker Heights,1299,False,0.783
+3012100,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,1989,False,0.2116
+3012200,Brooklyn,Sunset Park (Central),5762,False,0.9038
+3012600,Brooklyn,Bay Ridge,2831,False,0.7484
+3012700,Brooklyn,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,3896,False,0.8234
+3012801,Brooklyn,Dyker Heights,2192,False,0.9196
+3012901,Brooklyn,Park Slope,2389,False,0.0994
+3012902,Brooklyn,Park Slope,2996,False,0.3406
+3013000,Brooklyn,Bay Ridge,4794,False,0.8562
+3013100,Brooklyn,Park Slope,3936,False,0.4817
+3013200,Brooklyn,Dyker Heights,2422,False,0.8663
+3013300,Brooklyn,Park Slope,4567,False,0.1327
+3013400,Brooklyn,Bay Ridge,4510,False,0.7009
+3013500,Brooklyn,Park Slope,4223,False,0.1052
+3013600,Brooklyn,Bay Ridge,3849,False,0.6286
+3013700,Brooklyn,Park Slope,3574,False,0.3879
+3013800,Brooklyn,Bay Ridge,4083,False,0.6672
+3013900,Brooklyn,Park Slope,3637,False,0.2204
+3014000,Brooklyn,Dyker Heights,2051,False,0.6872
+3014101,Brooklyn,Park Slope,1036,False,0.2244
+3014102,Brooklyn,Windsor Terrace-South Slope,2027,False,0.6309
+3014200,Brooklyn,Bay Ridge,3403,False,0.6075
+3014300,Brooklyn,Sunset Park (West),4000,False,0.5642
+3014500,Brooklyn,Sunset Park (West),4048,False,0.506
+3014700,Brooklyn,Sunset Park (West),2675,False,0.487
+3014800,Brooklyn,Dyker Heights,1266,False,0.5493
+3014901,Brooklyn,Park Slope,1563,False,0.2767
+3014902,Brooklyn,Windsor Terrace-South Slope,4707,False,0.4778
+3015000,Brooklyn,Dyker Heights,1744,False,0.6345
+3015100,Brooklyn,Park Slope,4129,False,0.2793
+3015200,Brooklyn,Bay Ridge,2786,False,0.7275
+3015300,Brooklyn,Park Slope,2830,False,0.3065
+3015400,Brooklyn,Dyker Beach Park,0,False,0.0451
+3015500,Brooklyn,Park Slope,3904,False,0.0491
+3015700,Brooklyn,Park Slope,4853,False,0.0768
+3015900,Brooklyn,Park Slope,5102,False,0.2196
+3016000,Brooklyn,Bay Ridge,4647,False,0.5372
+3016100,Brooklyn,Prospect Heights,3726,False,0.2719
+3016200,Brooklyn,Bay Ridge,2409,False,0.4959
+3016300,Brooklyn,Prospect Heights,3906,False,0.7779
+3016400,Brooklyn,Fort Hamilton,1310,False,0.3191
+3016500,Brooklyn,Park Slope,6604,False,0.136
+3016600,Brooklyn,Dyker Heights,1940,False,0.065
+3016700,Brooklyn,Park Slope,4859,False,0.2295
+3016800,Brooklyn,Bath Beach,2166,False,0.3615
+3016900,Brooklyn,Windsor Terrace-South Slope,5244,False,0.2765
+3017000,Brooklyn,Bath Beach,3075,False,0.6106
+3017100,Brooklyn,Windsor Terrace-South Slope,4357,False,0.463
+3017200,Brooklyn,Bath Beach,3252,False,0.6275
+3017400,Brooklyn,Bath Beach,2384,False,0.4957
+3017500,Brooklyn,Green-Wood Cemetery,0,True,0.0
+3017600,Brooklyn,Bath Beach,2602,False,0.711
+3017700,Brooklyn,Prospect Park,0,True,0.0
+3017800,Brooklyn,Bath Beach,2901,False,0.8644
+3017900,Brooklyn,Fort Greene,4375,False,0.9236
+3018000,Brooklyn,Bath Beach,3253,False,0.7722
+3018100,Brooklyn,Fort Greene,3788,False,0.3813
+3018200,Brooklyn,Bensonhurst,3612,False,0.7391
+3018300,Brooklyn,Fort Greene,2749,False,0.0966
+3018400,Brooklyn,Bensonhurst,2295,False,0.5923
+3018501,Brooklyn,Fort Greene,4767,False,0.9492
+3018600,Brooklyn,Bensonhurst,2311,False,0.6568
+3018700,Brooklyn,Fort Greene,1459,False,0.5421
+3018800,Brooklyn,Bensonhurst,2882,False,0.5773
+3019000,Brooklyn,Bensonhurst,5114,False,0.8262
+3019100,Brooklyn,Clinton Hill,2993,False,0.5666
+3019200,Brooklyn,Borough Park,2876,False,0.9468
+3019300,Brooklyn,Clinton Hill,5684,False,0.841
+3019400,Brooklyn,Dyker Heights,3512,False,0.945
+3019500,Brooklyn,Clinton Hill,3405,False,0.3978
+3019600,Brooklyn,Dyker Heights,4670,False,0.938
+3019700,Brooklyn,Clinton Hill,3754,False,0.2455
+3019800,Brooklyn,Dyker Heights,1895,False,0.5102
+3019900,Brooklyn,Clinton Hill,3632,False,0.2761
+3020000,Brooklyn,Dyker Heights,2387,False,0.8384
+3020100,Brooklyn,Clinton Hill,4277,False,0.2415
+3020200,Brooklyn,Dyker Heights,1924,False,0.5611
+3020300,Brooklyn,Prospect Heights,1849,False,0.532
+3020400,Brooklyn,Dyker Heights,1886,False,0.3052
+3020500,Brooklyn,Prospect Heights,3407,False,0.1852
+3020600,Brooklyn,Dyker Heights,2692,False,0.6811
+3020700,Brooklyn,Prospect Heights,4923,False,0.2166
+3020800,Brooklyn,Dyker Heights,3251,False,0.6636
+3021000,Brooklyn,Dyker Heights,4089,False,0.7669
+3021100,Brooklyn,Fort Greene,3008,False,0.7336
+3021200,Brooklyn,Dyker Heights,4328,False,0.8452
+3021300,Brooklyn,Crown Heights (South),4346,False,0.5338
+3021400,Brooklyn,Borough Park,2482,False,0.7536
+3021500,Brooklyn,Prospect Heights,6271,False,0.6149
+3021600,Brooklyn,Borough Park,3945,False,0.81
+3021700,Brooklyn,Crown Heights (North),3493,False,0.6956
+3021800,Brooklyn,Borough Park,2927,False,0.6284
+3021900,Brooklyn,Crown Heights (North),3882,False,0.5767
+3022000,Brooklyn,Borough Park,5153,False,0.7903
+3022100,Brooklyn,Crown Heights (North),4058,False,0.8454
+3022200,Brooklyn,Borough Park,4034,False,0.8408
+3022400,Brooklyn,Borough Park,5479,False,0.7479
+3022600,Brooklyn,Borough Park,2478,False,0.8422
+3022700,Brooklyn,Bedford-Stuyvesant (West),4244,False,0.4429
+3022800,Brooklyn,Borough Park,4129,False,0.9173
+3022900,Brooklyn,Bedford-Stuyvesant (West),4082,False,0.3189
+3023000,Brooklyn,Borough Park,4555,False,0.7655
+3023100,Brooklyn,Clinton Hill,3623,False,0.4392
+3023200,Brooklyn,Borough Park,6593,False,0.6408
+3023300,Brooklyn,Bedford-Stuyvesant (West),6953,False,0.8076
+3023400,Brooklyn,Borough Park,5080,False,0.6794
+3023500,Brooklyn,Bedford-Stuyvesant (West),5613,False,0.8011
+3023600,Brooklyn,Borough Park,5924,False,0.6393
+3023800,Brooklyn,Borough Park,4563,False,0.6518
+3024000,Brooklyn,Borough Park,6001,False,0.7519
+3024100,Brooklyn,Bedford-Stuyvesant (West),2876,False,0.8199
+3024200,Brooklyn,Borough Park,2618,False,0.6178
+3024300,Brooklyn,Bedford-Stuyvesant (West),4454,False,0.7517
+3024400,Brooklyn,Mapleton-Midwood (West),3636,False,0.7853
+3024500,Brooklyn,Bedford-Stuyvesant (West),4513,False,0.5452
+3024600,Brooklyn,Mapleton-Midwood (West),3011,False,0.8851
+3024700,Brooklyn,Bedford-Stuyvesant (West),2594,False,0.6161
+3024800,Brooklyn,Bensonhurst,2506,False,0.7692
+3024900,Brooklyn,Bedford-Stuyvesant (West),4146,False,0.5071
+3025000,Brooklyn,Bensonhurst,1914,False,0.7458
+3025100,Brooklyn,Bedford-Stuyvesant (West),4032,False,0.8473
+3025200,Brooklyn,Bensonhurst,5501,False,0.8724
+3025300,Brooklyn,Bedford-Stuyvesant (West),4003,False,0.8095
+3025400,Brooklyn,Bensonhurst,3306,False,0.8557
+3025500,Brooklyn,Bedford-Stuyvesant (West),5558,False,0.9399
+3025600,Brooklyn,Bensonhurst,3134,False,0.8625
+3025700,Brooklyn,Bedford-Stuyvesant (West),2584,False,0.75
+3025800,Brooklyn,Bensonhurst,4871,False,0.9374
+3025901,Brooklyn,Bedford-Stuyvesant (West),2077,False,0.8528
+3025902,Brooklyn,Bedford-Stuyvesant (West),3694,False,0.9199
+3026000,Brooklyn,Bensonhurst,3402,False,0.8207
+3026100,Brooklyn,Bedford-Stuyvesant (West),5358,False,0.7627
+3026200,Brooklyn,Bensonhurst,2819,False,0.7349
+3026300,Brooklyn,Bedford-Stuyvesant (West),2097,False,0.6874
+3026400,Brooklyn,Bensonhurst,4446,False,0.792
+3026500,Brooklyn,Bedford-Stuyvesant (West),4192,False,0.6056
+3026600,Brooklyn,Bensonhurst,3662,False,0.8228
+3026700,Brooklyn,Bedford-Stuyvesant (West),4533,False,0.6085
+3026800,Brooklyn,Bensonhurst,4917,False,0.9378
+3026900,Brooklyn,Bedford-Stuyvesant (West),3249,False,0.687
+3027000,Brooklyn,Bensonhurst,2519,False,0.6773
+3027100,Brooklyn,Bedford-Stuyvesant (East),3553,False,0.8574
+3027200,Brooklyn,Bensonhurst,3803,False,0.7581
+3027300,Brooklyn,Bedford-Stuyvesant (East),3899,False,0.6475
+3027400,Brooklyn,Bensonhurst,3412,False,0.8169
+3027500,Brooklyn,Bedford-Stuyvesant (East),5031,False,0.5999
+3027600,Brooklyn,Bensonhurst,3996,False,0.8523
+3027700,Brooklyn,Bedford-Stuyvesant (East),4473,False,0.8794
+3027800,Brooklyn,Bensonhurst,3337,False,0.795
+3027900,Brooklyn,Bedford-Stuyvesant (East),3459,False,0.656
+3028000,Brooklyn,Bath Beach,1946,False,0.5037
+3028100,Brooklyn,Bedford-Stuyvesant (East),5175,False,0.916
+3028200,Brooklyn,Bath Beach,3623,False,0.78
+3028300,Brooklyn,Bedford-Stuyvesant (East),4015,False,0.9751
+3028400,Brooklyn,Bensonhurst,3614,False,0.8053
+3028501,Brooklyn,Bedford-Stuyvesant (East),356,False,0.8943
+3028502,Brooklyn,Bedford-Stuyvesant (East),3173,False,0.888
+3028600,Brooklyn,Bath Beach,5797,False,0.8656
+3028700,Brooklyn,Bedford-Stuyvesant (East),3488,False,0.7988
+3028800,Brooklyn,Bensonhurst,3703,False,0.8587
+3028900,Brooklyn,Bedford-Stuyvesant (East),3782,False,0.8081
+3029000,Brooklyn,Bensonhurst,3852,False,0.8857
+3029100,Brooklyn,Bedford-Stuyvesant (East),3525,False,0.6167
+3029200,Brooklyn,Bath Beach,2766,False,0.8734
+3029300,Brooklyn,Bedford-Stuyvesant (East),3553,False,0.7806
+3029400,Brooklyn,Gravesend (West),2614,False,0.942
+3029500,Brooklyn,Bedford-Stuyvesant (East),4113,False,0.5786
+3029600,Brooklyn,Gravesend (West),6037,False,0.8178
+3029700,Brooklyn,Bedford-Stuyvesant (East),4761,False,0.6684
+3029800,Brooklyn,Gravesend (West),4387,False,0.7203
+3029900,Brooklyn,Bedford-Stuyvesant (East),2431,False,0.8235
+3030000,Brooklyn,Gravesend (West),4415,False,0.7467
+3030100,Brooklyn,Ocean Hill,3350,False,0.7629
+3030200,Brooklyn,Gravesend (West),4448,False,0.779
+3030300,Brooklyn,Ocean Hill,5007,False,0.9308
+3030400,Brooklyn,Gravesend (West),4547,False,0.8804
+3030500,Brooklyn,Crown Heights (North),7144,False,0.5956
+3030600,Brooklyn,Gravesend (South),2002,False,0.9038
+3030700,Brooklyn,Crown Heights (North),7284,False,0.9139
+3030800,Brooklyn,Gravesend (South),1944,False,0.5912
+3030900,Brooklyn,Crown Heights (North),2444,False,0.8462
+3031100,Brooklyn,Crown Heights (North),3014,False,0.6961
+3031300,Brooklyn,Crown Heights (North),5111,False,0.6868
+3031401,Brooklyn,Gravesend (South),5157,False,0.7661
+3031402,Brooklyn,Calvert Vaux Park,0,True,0.0
+3031500,Brooklyn,Crown Heights (North),5348,False,0.4754
+3031701,Brooklyn,Crown Heights (North),3792,False,0.5047
+3031702,Brooklyn,Crown Heights (North),3834,False,0.4259
+3031900,Brooklyn,Crown Heights (South),3100,False,0.6589
+3032100,Brooklyn,Crown Heights (South),5254,False,0.795
+3032300,Brooklyn,Crown Heights (South),3575,False,0.6556
+3032500,Brooklyn,Crown Heights (South),6321,False,0.7756
+3032600,Brooklyn,Coney Island-Sea Gate,7510,False,0.9382
+3032700,Brooklyn,Prospect Lefferts Gardens-Wingate,2870,False,0.7104
+3032800,Brooklyn,Coney Island-Sea Gate,2848,False,0.9479
+3032900,Brooklyn,Prospect Lefferts Gardens-Wingate,6174,False,0.7756
+3033000,Brooklyn,Coney Island-Sea Gate,5007,False,0.9426
+3033100,Brooklyn,Crown Heights (South),4441,False,0.8091
+3033300,Brooklyn,Crown Heights (South),4578,False,0.8823
+3033500,Brooklyn,Crown Heights (South),3218,False,0.679
+3033600,Brooklyn,Coney Island-Sea Gate,5217,False,0.6686
+3033701,Brooklyn,Crown Heights (North),2603,False,0.9063
+3033702,Brooklyn,Crown Heights (South),1660,False,0.6855
+3033900,Brooklyn,Crown Heights (North),4720,False,0.8348
+3034000,Brooklyn,Coney Island-Sea Gate,1998,False,0.9557
+3034100,Brooklyn,Crown Heights (North),3240,False,0.8216
+3034200,Brooklyn,Coney Island-Sea Gate,6615,False,0.9928
+3034300,Brooklyn,Crown Heights (North),5340,False,0.9528
+3034500,Brooklyn,Crown Heights (North),2833,False,0.7034
+3034700,Brooklyn,Crown Heights (North),3720,False,0.9112
+3034800,Brooklyn,Coney Island-Sea Gate,2851,False,0.873
+3034901,Brooklyn,Crown Heights (North),1937,False,0.7585
+3034902,Brooklyn,Crown Heights (South),3934,False,0.8992
+3035000,Brooklyn,Coney Island-Sea Gate,3355,False,0.5794
+3035101,Brooklyn,Crown Heights (North),2565,False,0.9624
+3035102,Brooklyn,Crown Heights (South),2659,False,0.862
+3035200,Brooklyn,Coney Island-Sea Gate,1401,False,0.8433
+3035301,Brooklyn,Crown Heights (North),2731,False,0.8718
+3035302,Brooklyn,Crown Heights (South),3022,False,0.7798
+3035400,Brooklyn,Coney Island-Sea Gate,6315,False,0.5269
+3035500,Brooklyn,Crown Heights (South),5772,False,0.9239
+3035601,Brooklyn,Coney Island-Sea Gate,2879,False,0.6613
+3035602,Brooklyn,Coney Island-Sea Gate,5875,False,0.6743
+3035701,Brooklyn,Crown Heights (North),2414,False,0.903
+3035702,Brooklyn,Lincoln Terrace Park,0,True,0.0
+3035900,Brooklyn,Crown Heights (North),5944,False,0.8985
+3036001,Brooklyn,Brighton Beach,3055,False,0.8349
+3036002,Brooklyn,Brighton Beach,4311,False,0.7775
+3036100,Brooklyn,Ocean Hill,2914,False,0.9705
+3036200,Brooklyn,Brighton Beach,3866,False,0.8766
+3036300,Brooklyn,Ocean Hill,5861,False,0.9635
+3036400,Brooklyn,Brighton Beach,2441,False,0.9047
+3036501,Brooklyn,Ocean Hill,3299,False,0.7703
+3036502,Brooklyn,Ocean Hill,1655,False,0.8102
+3036600,Brooklyn,Brighton Beach,4315,False,0.8994
+3036700,Brooklyn,Ocean Hill,1942,False,0.8399
+3036900,Brooklyn,Ocean Hill,5840,False,0.8939
+3037000,Brooklyn,Gravesend (South),4358,False,0.652
+3037100,Brooklyn,Ocean Hill,5344,False,0.6168
+3037300,Brooklyn,Ocean Hill,4831,False,0.8471
+3037401,Brooklyn,Gravesend (South),4735,False,0.7697
+3037402,Brooklyn,Gravesend (South),4967,False,0.8507
+3037500,Brooklyn,Bedford-Stuyvesant (East),3269,False,0.7931
+3037700,Brooklyn,Bedford-Stuyvesant (East),5229,False,0.749
+3037900,Brooklyn,Bedford-Stuyvesant (East),5122,False,0.8032
+3038100,Brooklyn,Bedford-Stuyvesant (East),5605,False,0.719
+3038200,Brooklyn,Gravesend (South),6190,False,0.9783
+3038300,Brooklyn,Bedford-Stuyvesant (East),5573,False,0.4571
+3038500,Brooklyn,Bedford-Stuyvesant (East),4556,False,0.4792
+3038600,Brooklyn,Gravesend (East)-Homecrest,3336,False,0.665
+3038700,Brooklyn,Bedford-Stuyvesant (East),4157,False,0.8504
+3038800,Brooklyn,Gravesend (East)-Homecrest,4691,False,0.6366
+3038900,Brooklyn,Bushwick (West),3072,False,0.579
+3039000,Brooklyn,Gravesend (East)-Homecrest,2592,False,0.684
+3039100,Brooklyn,Bushwick (West),3844,False,0.76
+3039200,Brooklyn,Gravesend (East)-Homecrest,3370,False,0.7011
+3039300,Brooklyn,Bushwick (West),4284,False,0.8313
+3039400,Brooklyn,Gravesend (East)-Homecrest,2184,False,0.8148
+3039500,Brooklyn,Bushwick (East),3838,False,0.7465
+3039600,Brooklyn,Gravesend (East)-Homecrest,2090,False,0.5404
+3039700,Brooklyn,Bushwick (East),3076,False,0.7326
+3039800,Brooklyn,Gravesend (East)-Homecrest,3103,False,0.7751
+3039900,Brooklyn,Bushwick (East),4551,False,0.8002
+3040000,Brooklyn,Gravesend (West),3073,False,0.7437
+3040100,Brooklyn,Bushwick (East),3423,False,0.9154
+3040200,Brooklyn,Gravesend (West),2936,False,0.7277
+3040300,Brooklyn,Bushwick (East),4094,False,0.8201
+3040400,Brooklyn,Gravesend (West),2563,False,0.6296
+3040500,Brooklyn,Bushwick (East),1584,False,0.6091
+3040600,Brooklyn,Gravesend (West),3992,False,0.6581
+3040700,Brooklyn,The Evergreens Cemetery,0,True,0.0
+3040800,Brooklyn,Gravesend (West),3862,False,0.5273
+3040900,Brooklyn,Bushwick (East),4358,False,0.8916
+3041000,Brooklyn,Gravesend (West),2055,False,0.8272
+3041100,Brooklyn,Bushwick (East),3778,False,0.7998
+3041200,Brooklyn,Gravesend (West),3454,False,0.6792
+3041300,Brooklyn,Bushwick (East),3646,False,0.7266
+3041401,Brooklyn,Gravesend (East)-Homecrest,1396,False,0.6876
+3041402,Brooklyn,Gravesend (East)-Homecrest,2052,False,0.854
+3041500,Brooklyn,Bushwick (East),4472,False,0.6039
+3041600,Brooklyn,Gravesend (East)-Homecrest,2178,False,0.5568
+3041700,Brooklyn,Bushwick (East),3330,False,0.9641
+3041800,Brooklyn,Gravesend (East)-Homecrest,2785,False,0.8604
+3041900,Brooklyn,Bushwick (East),3866,False,0.8709
+3042000,Brooklyn,Gravesend (East)-Homecrest,1812,False,0.723
+3042100,Brooklyn,Bushwick (West),4505,False,0.8338
+3042200,Brooklyn,Gravesend (East)-Homecrest,3624,False,0.8194
+3042300,Brooklyn,Bushwick (West),3990,False,0.8116
+3042400,Brooklyn,Gravesend (West),3753,False,0.8367
+3042500,Brooklyn,Bushwick (West),3412,False,0.7967
+3042600,Brooklyn,Gravesend (West),4782,False,0.8357
+3042700,Brooklyn,Bushwick (West),4690,False,0.7186
+3042800,Brooklyn,Gravesend (West),3892,False,0.8045
+3042900,Brooklyn,Bushwick (West),5558,False,0.8677
+3043000,Brooklyn,Bensonhurst,3738,False,0.8547
+3043100,Brooklyn,Bushwick (West),4695,False,0.7117
+3043200,Brooklyn,Bensonhurst,4504,False,0.8283
+3043300,Brooklyn,Bushwick (East),3820,False,0.9371
+3043400,Brooklyn,Bensonhurst,4014,False,0.8737
+3043500,Brooklyn,Bushwick (East),5191,False,0.7617
+3043600,Brooklyn,Bensonhurst,5057,False,0.833
+3043700,Brooklyn,Bushwick (East),6041,False,0.7652
+3043800,Brooklyn,Mapleton-Midwood (West),2463,False,0.6944
+3043900,Brooklyn,Bushwick (East),3919,False,0.864
+3044000,Brooklyn,Mapleton-Midwood (West),2952,False,0.8146
+3044100,Brooklyn,Bushwick (West),5563,False,0.8188
+3044200,Brooklyn,Mapleton-Midwood (West),2499,False,0.6001
+3044300,Brooklyn,Bushwick (West),4537,False,0.6535
+3044400,Brooklyn,Mapleton-Midwood (West),3900,False,0.8602
+3044500,Brooklyn,Bushwick (West),4519,False,0.8163
+3044600,Brooklyn,Mapleton-Midwood (West),2055,False,0.9506
+3044700,Brooklyn,Bushwick (West),2487,False,0.9106
+3044800,Brooklyn,Mapleton-Midwood (West),1918,False,0.5853
+3044901,Brooklyn,East Williamsburg,2884,False,0.9553
+3044902,Brooklyn,East Williamsburg,0,True,0.0
+3045000,Brooklyn,Mapleton-Midwood (West),982,False,0.1506
+3045200,Brooklyn,Mapleton-Midwood (West),2766,False,0.3987
+3045300,Brooklyn,East Williamsburg,2291,False,0.8907
+3045400,Brooklyn,Mapleton-Midwood (West),1737,False,0.7205
+3045600,Brooklyn,Mapleton-Midwood (West),2202,False,0.8241
+3045800,Brooklyn,Mapleton-Midwood (West),1196,False,0.2333
+3046000,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,3529,False,0.8047
+3046201,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,2287,False,0.8511
+3046202,Brooklyn,Mapleton-Midwood (West),1960,False,0.5807
+3046400,Brooklyn,Mapleton-Midwood (West),2847,False,0.5147
+3046800,Brooklyn,Mapleton-Midwood (West),2213,False,0.4678
+3047000,Brooklyn,Borough Park,2527,False,0.5326
+3047200,Brooklyn,Borough Park,3009,False,0.6429
+3047400,Brooklyn,Borough Park,2590,False,0.8692
+3047600,Brooklyn,Borough Park,3132,False,0.6123
+3047700,Brooklyn,East Williamsburg,4017,False,0.2381
+3047800,Brooklyn,Borough Park,4398,False,0.7037
+3048000,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,3324,False,0.958
+3048100,Brooklyn,East Williamsburg,3053,False,0.8026
+3048200,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,5545,False,0.8633
+3048400,Brooklyn,Kensington,5889,False,0.7528
+3048500,Brooklyn,East Williamsburg,2329,False,0.5431
+3048600,Brooklyn,Kensington,3556,False,0.8015
+3048800,Brooklyn,Kensington,4420,False,0.8043
+3048900,Brooklyn,East Williamsburg,3709,False,0.9585
+3049000,Brooklyn,Kensington,5573,False,0.8475
+3049100,Brooklyn,East Williamsburg,6993,False,0.8861
+3049200,Brooklyn,Kensington,2978,False,0.8087
+3049301,Brooklyn,East Williamsburg,2408,False,0.9439
+3049302,Brooklyn,East Williamsburg,5262,False,0.8464
+3049400,Brooklyn,Kensington,5372,False,0.7241
+3049500,Brooklyn,East Williamsburg,2546,False,0.4474
+3049600,Brooklyn,Kensington,3938,False,0.8481
+3049700,Brooklyn,East Williamsburg,3076,False,0.4687
+3049800,Brooklyn,Kensington,4036,False,0.6809
+3049900,Brooklyn,Greenpoint,2088,False,0.329
+3050001,Brooklyn,Windsor Terrace-South Slope,2250,False,0.5334
+3050002,Brooklyn,Kensington,1966,False,0.3603
+3050100,Brooklyn,East Williamsburg,3373,False,0.4083
+3050202,Brooklyn,Windsor Terrace-South Slope,2460,False,0.3628
+3050300,Brooklyn,East Williamsburg,2910,False,0.1668
+3050401,Brooklyn,Windsor Terrace-South Slope,3171,False,0.5552
+3050402,Brooklyn,Kensington,1758,False,0.2371
+3050500,Brooklyn,East Williamsburg,4136,False,0.8962
+3050600,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,5820,False,0.8363
+3050700,Brooklyn,South Williamsburg,3780,False,0.8441
+3050801,Brooklyn,Flatbush,3719,False,0.9021
+3050803,Brooklyn,Flatbush,2752,False,0.806
+3050804,Brooklyn,Flatbush,6597,False,0.6821
+3050900,Brooklyn,South Williamsburg,6003,False,0.59
+3051001,Brooklyn,Flatbush,4491,False,0.9224
+3051002,Brooklyn,Flatbush,4038,False,0.7598
+3051100,Brooklyn,East Williamsburg,4491,False,0.8205
+3051200,Brooklyn,Flatbush,6470,False,0.7804
+3051300,Brooklyn,Williamsburg,5825,False,0.6661
+3051400,Brooklyn,Flatbush,7733,False,0.8699
+3051500,Brooklyn,Williamsburg,2812,False,0.0833
+3051601,Brooklyn,Flatbush,5132,False,0.8049
+3051602,Brooklyn,Flatbush,3843,False,0.861
+3051700,Brooklyn,Williamsburg,2857,False,0.1578
+3051800,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,3455,False,0.6207
+3051900,Brooklyn,Williamsburg,5257,False,0.0633
+3052000,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,3951,False,0.6897
+3052300,Brooklyn,Williamsburg,5376,False,0.8072
+3052500,Brooklyn,Williamsburg,3321,False,0.8112
+3052600,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,4366,False,0.7956
+3052700,Brooklyn,Williamsburg,6917,False,0.8891
+3052800,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,1935,False,0.6866
+3052900,Brooklyn,South Williamsburg,2920,False,0.791
+3053000,Brooklyn,Midwood,4133,False,0.8078
+3053101,Brooklyn,South Williamsburg,2915,False,0.6364
+3053102,Brooklyn,South Williamsburg,6244,False,0.7309
+3053200,Brooklyn,Midwood,2759,False,0.8254
+3053300,Brooklyn,South Williamsburg,6367,False,0.7401
+3053400,Brooklyn,Midwood,4927,False,0.9272
+3053500,Brooklyn,South Williamsburg,4033,False,0.611
+3053700,Brooklyn,South Williamsburg,4275,False,0.776
+3053800,Brooklyn,Midwood,5759,False,0.8555
+3053900,Brooklyn,South Williamsburg,2878,False,0.892
+3054200,Brooklyn,Midwood,4138,False,0.8678
+3054300,Brooklyn,Brooklyn Navy Yard,0,True,0.0
+3054400,Brooklyn,Midwood,4140,False,0.7787
+3054500,Brooklyn,South Williamsburg,7650,False,0.9475
+3054600,Brooklyn,Midwood,5445,False,0.9302
+3054700,Brooklyn,Williamsburg,6717,False,0.7906
+3054800,Brooklyn,Madison,2248,False,0.8017
+3054900,Brooklyn,Williamsburg,4577,False,0.5828
+3055000,Brooklyn,Madison,3773,False,0.8344
+3055100,Brooklyn,Williamsburg,5413,False,0.6629
+3055200,Brooklyn,Madison,3625,False,0.7503
+3055300,Brooklyn,Williamsburg,3065,False,0.3162
+3055400,Brooklyn,Gravesend (East)-Homecrest,4252,False,0.7446
+3055500,Brooklyn,Williamsburg,9345,False,0.1284
+3055600,Brooklyn,Gravesend (East)-Homecrest,4079,False,0.7182
+3055700,Brooklyn,Williamsburg,1834,False,0.0631
+3055800,Brooklyn,Madison,2511,False,0.6754
+3056000,Brooklyn,Madison,3651,False,0.8359
+3056100,Brooklyn,Greenpoint,3776,False,0.3447
+3056200,Brooklyn,Madison,1936,False,0.1991
+3056301,Brooklyn,Greenpoint,4387,False,0.7264
+3056302,Brooklyn,Greenpoint,1638,False,0.7064
+3056400,Brooklyn,Madison,2735,False,0.3974
+3056500,Brooklyn,Greenpoint,3432,False,0.223
+3056600,Brooklyn,Madison,2679,False,0.6745
+3056800,Brooklyn,Madison,1440,False,0.3117
+3056900,Brooklyn,Greenpoint,1762,False,0.3539
+3057000,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,3790,False,0.5415
+3057100,Brooklyn,Greenpoint,4036,False,0.3864
+3057200,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,5394,False,0.9424
+3057300,Brooklyn,Greenpoint,2545,False,0.3482
+3057400,Brooklyn,Madison,2993,False,0.5916
+3057500,Brooklyn,Greenpoint,4417,False,0.5242
+3057600,Brooklyn,Madison,3157,False,0.7403
+3057800,Brooklyn,Madison,2964,False,0.7587
+3057901,Brooklyn,Greenpoint,1274,False,0.8159
+3057902,Brooklyn,Greenpoint,0,True,0.0
+3058000,Brooklyn,Madison,4214,False,0.7509
+3058200,Brooklyn,Gravesend (East)-Homecrest,2697,False,0.621
+3058400,Brooklyn,Gravesend (East)-Homecrest,3655,False,0.7281
+3058600,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2769,False,0.818
+3058800,Brooklyn,Gravesend (East)-Homecrest,3542,False,0.6707
+3058901,Brooklyn,Greenpoint,1804,False,0.2586
+3058902,Brooklyn,Greenpoint,0,True,0.0
+3059000,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2025,False,0.7612
+3059100,Brooklyn,Greenpoint,3963,False,0.3438
+3059200,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,4190,False,0.6267
+3059300,Brooklyn,Greenpoint,2396,False,0.4214
+3059402,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,5942,False,0.5098
+3059403,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,3456,False,0.7273
+3059404,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,4313,False,0.831
+3059600,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2445,False,0.6769
+3059800,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,3712,False,0.6155
+3060000,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,6344,False,0.5387
+3060600,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2896,False,0.773
+3060800,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,3986,False,0.7895
+3061002,Brooklyn,Brighton Beach,5247,False,0.6045
+3061003,Brooklyn,Brighton Beach,1842,False,0.8388
+3061004,Brooklyn,Brighton Beach,6218,False,0.8439
+3061200,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,1169,False,0.343
+3061600,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,1508,False,0.5244
+3062000,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2021,False,0.324
+3062200,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,2786,False,0.8711
+3062600,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,3105,False,0.6303
+3062800,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,5009,False,0.4267
+3063200,Brooklyn,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,1471,False,0.6009
+3063600,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1254,False,0.2017
+3063800,Brooklyn,Madison,2258,False,0.3689
+3064000,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1768,False,0.0342
+3064200,Brooklyn,Madison,2617,False,0.6644
+3064400,Brooklyn,Marine Park-Mill Basin-Bergen Beach,2981,False,0.336
+3064600,Brooklyn,Marine Park-Mill Basin-Bergen Beach,2337,False,0.4383
+3064800,Brooklyn,Marine Park-Mill Basin-Bergen Beach,2430,False,0.3799
+3065000,Brooklyn,Flatlands,1524,False,0.8671
+3065200,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1173,False,0.0635
+3065400,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1592,False,0.2919
+3065600,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1900,False,0.1694
+3065800,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1853,False,0.2468
+3066000,Brooklyn,Marine Park-Mill Basin-Bergen Beach,2100,False,0.213
+3066200,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1392,False,0.3662
+3066600,Brooklyn,Marine Park-Plumb Island,0,True,0.0
+3067000,Brooklyn,Marine Park-Mill Basin-Bergen Beach,2928,False,0.432
+3067200,Brooklyn,Flatlands,1713,False,0.5663
+3067400,Brooklyn,Flatlands,1968,False,0.6807
+3067600,Brooklyn,Flatlands,1847,False,0.4662
+3067800,Brooklyn,Flatlands,3312,False,0.61
+3068000,Brooklyn,Flatlands,2096,False,0.7321
+3068200,Brooklyn,Flatlands,2587,False,0.2949
+3068600,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1721,False,0.4575
+3068800,Brooklyn,Flatlands,1872,False,0.4337
+3069000,Brooklyn,Flatlands,2007,False,0.5634
+3069200,Brooklyn,Flatlands,2354,False,0.2613
+3069601,Brooklyn,Marine Park-Mill Basin-Bergen Beach,3400,False,0.3693
+3069602,Brooklyn,Marine Park-Mill Basin-Bergen Beach,5748,False,0.5058
+3069800,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1534,False,0.5235
+3070000,Brooklyn,Marine Park-Mill Basin-Bergen Beach,1344,False,0.479
+3070201,Brooklyn,Marine Park-Mill Basin-Bergen Beach,5775,False,0.2154
+3070202,Brooklyn,Barren Island-Floyd Bennett Field,20,False,0.0013
+3070203,Brooklyn,Jamaica Bay (West),0,True,0.0
+3070601,Brooklyn,Marine Park-Mill Basin-Bergen Beach,3468,False,0.1405
+3070602,Brooklyn,McGuire Fields,0,True,0.0
+3072000,Brooklyn,Flatlands,2109,False,0.7136
+3072200,Brooklyn,Flatlands,3165,False,0.8055
+3072400,Brooklyn,Flatlands,1939,False,0.5106
+3072600,Brooklyn,Flatlands,2392,False,0.691
+3072800,Brooklyn,Flatlands,3791,False,0.6665
+3073000,Brooklyn,Flatlands,2676,False,0.5511
+3073200,Brooklyn,Flatlands,2195,False,0.7422
+3073400,Brooklyn,Flatlands,1720,False,0.2978
+3073600,Brooklyn,Flatlands,3186,False,0.7216
+3073800,Brooklyn,Flatlands,3863,False,0.9053
+3074000,Brooklyn,Flatlands,3963,False,0.6355
+3074200,Brooklyn,Flatlands,3144,False,0.86
+3074400,Brooklyn,Flatlands,3084,False,0.4256
+3074600,Brooklyn,Flatlands,2643,False,0.5746
+3074800,Brooklyn,Midwood,1725,False,0.7477
+3075000,Brooklyn,Midwood,3104,False,0.5347
+3075200,Brooklyn,Midwood,1076,False,0.0743
+3075400,Brooklyn,Midwood,1262,False,0.2873
+3075600,Brooklyn,Midwood,2121,False,0.4219
+3075800,Brooklyn,Midwood,1742,False,0.722
+3076000,Brooklyn,Midwood,2935,False,0.7003
+3076200,Brooklyn,Midwood,4633,False,0.9353
+3076400,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,4230,False,0.8599
+3076600,Brooklyn,Flatbush,2182,False,0.8526
+3076800,Brooklyn,Midwood,4064,False,0.7983
+3077000,Brooklyn,Flatbush,2583,False,0.703
+3077200,Brooklyn,Flatbush,3560,False,0.6908
+3077400,Brooklyn,Flatbush,3441,False,0.598
+3077600,Brooklyn,Flatlands,3882,False,0.7068
+3078000,Brooklyn,East Flatbush-Farragut,2413,False,0.5412
+3078200,Brooklyn,East Flatbush-Farragut,4349,False,0.7994
+3078400,Brooklyn,East Flatbush-Farragut,2830,False,0.7387
+3078601,Brooklyn,Flatbush,2475,False,0.6134
+3078602,Brooklyn,East Flatbush-Farragut,2122,False,0.8749
+3078801,Brooklyn,Flatbush,2208,False,0.8416
+3078802,Brooklyn,East Flatbush-Farragut,1793,False,0.7568
+3079001,Brooklyn,Flatbush,1747,False,0.8618
+3079002,Brooklyn,East Flatbush-Erasmus,3042,False,0.8848
+3079201,Brooklyn,Flatbush,1200,False,0.5942
+3079202,Brooklyn,East Flatbush-Erasmus,2255,False,0.9357
+3079400,Brooklyn,East Flatbush-Erasmus,1978,False,0.8903
+3079601,Brooklyn,Prospect Lefferts Gardens-Wingate,3681,False,0.6933
+3079602,Brooklyn,Flatbush,5324,False,0.6378
+3079801,Brooklyn,Prospect Lefferts Gardens-Wingate,3198,False,0.5406
+3079802,Brooklyn,Prospect Lefferts Gardens-Wingate,5129,False,0.5299
+3080000,Brooklyn,Prospect Lefferts Gardens-Wingate,3697,False,0.6927
+3080200,Brooklyn,Prospect Lefferts Gardens-Wingate,5008,False,0.637
+3080400,Brooklyn,Prospect Lefferts Gardens-Wingate,3238,False,0.7294
+3080600,Brooklyn,Prospect Lefferts Gardens-Wingate,3466,False,0.6573
+3080800,Brooklyn,Prospect Lefferts Gardens-Wingate,1796,False,0.9886
+3081000,Brooklyn,Prospect Lefferts Gardens-Wingate,2530,False,0.8118
+3081400,Brooklyn,East Flatbush-Rugby,2655,False,0.7682
+3081600,Brooklyn,East Flatbush-Erasmus,2922,False,0.7973
+3081800,Brooklyn,East Flatbush-Erasmus,4280,False,0.734
+3082000,Brooklyn,East Flatbush-Erasmus,5436,False,0.8838
+3082200,Brooklyn,East Flatbush-Erasmus,7594,False,0.8806
+3082400,Brooklyn,East Flatbush-Erasmus,5116,False,0.6125
+3082600,Brooklyn,East Flatbush-Erasmus,4923,False,0.753
+3082800,Brooklyn,East Flatbush-Erasmus,3531,False,0.7366
+3083000,Brooklyn,East Flatbush-Farragut,6490,False,0.8621
+3083200,Brooklyn,East Flatbush-Farragut,2135,False,0.7714
+3083400,Brooklyn,East Flatbush-Farragut,1650,False,0.6621
+3083600,Brooklyn,East Flatbush-Farragut,2031,False,0.5984
+3083800,Brooklyn,East Flatbush-Farragut,2109,False,0.4431
+3084000,Brooklyn,East Flatbush-Farragut,2631,False,0.625
+3084600,Brooklyn,East Flatbush-Farragut,1905,False,0.6193
+3084800,Brooklyn,East Flatbush-Rugby,1645,False,0.6891
+3085000,Brooklyn,East Flatbush-Rugby,1747,False,0.5902
+3085200,Brooklyn,Holy Cross Cemetery,24,False,0.0067
+3085400,Brooklyn,East Flatbush-Farragut,1998,False,0.5973
+3085600,Brooklyn,East Flatbush-Erasmus,3947,False,0.5938
+3085800,Brooklyn,East Flatbush-Rugby,1995,False,0.7155
+3086000,Brooklyn,East Flatbush-Rugby,3323,False,0.7262
+3086200,Brooklyn,East Flatbush-Rugby,3008,False,0.5817
+3086400,Brooklyn,East Flatbush-Rugby,2922,False,0.6197
+3086600,Brooklyn,East Flatbush-Rugby,3289,False,0.7271
+3086800,Brooklyn,East Flatbush-Rugby,3366,False,0.7536
+3087000,Brooklyn,East Flatbush-Rugby,3253,False,0.8728
+3087200,Brooklyn,East Flatbush-Rugby,3045,False,0.7595
+3087401,Brooklyn,Prospect Lefferts Gardens-Wingate,3730,False,0.8028
+3087600,Brooklyn,Prospect Lefferts Gardens-Wingate,1825,False,0.7673
+3087800,Brooklyn,East Flatbush-Rugby,2448,False,0.7365
+3088001,Brooklyn,Prospect Lefferts Gardens-Wingate,2135,False,0.7165
+3088002,Brooklyn,East Flatbush-Rugby,1187,False,0.4685
+3088200,Brooklyn,East Flatbush-Remsen Village,6411,False,0.8772
+3088400,Brooklyn,East Flatbush-Remsen Village,4640,False,0.9251
+3088600,Brooklyn,East Flatbush-Remsen Village,4078,False,0.9078
+3088800,Brooklyn,East Flatbush-Remsen Village,4191,False,0.8405
+3089000,Brooklyn,East Flatbush-Remsen Village,6935,False,0.8485
+3089200,Brooklyn,East Flatbush-Remsen Village,3130,False,0.9333
+3089400,Brooklyn,Brownsville,3369,False,0.9466
+3089600,Brooklyn,Brownsville,3272,False,0.9334
+3089800,Brooklyn,Brownsville,2227,False,0.6395
+3090000,Brooklyn,Brownsville,4542,False,0.9485
+3090200,Brooklyn,Brownsville,3509,False,0.9568
+3090600,Brooklyn,Brownsville,3476,False,0.9462
+3090800,Brooklyn,Brownsville,5498,False,0.8412
+3091000,Brooklyn,Brownsville,4613,False,0.9589
+3091200,Brooklyn,Brownsville,5312,False,0.9392
+3091600,Brooklyn,Brownsville,3686,False,0.9433
+3091800,Brooklyn,Brownsville,2340,False,0.8821
+3092000,Brooklyn,Brownsville,2247,False,0.7859
+3092200,Brooklyn,Brownsville,2335,False,0.7454
+3092400,Brooklyn,Brownsville,2673,False,0.907
+3092800,Brooklyn,East Flatbush-Remsen Village,2745,False,0.5379
+3093000,Brooklyn,East Flatbush-Remsen Village,3046,False,0.5758
+3093200,Brooklyn,East Flatbush-Farragut,1537,False,0.3303
+3093400,Brooklyn,East Flatbush-Remsen Village,2585,False,0.3963
+3093600,Brooklyn,East Flatbush-Rugby,1679,False,0.5969
+3093800,Brooklyn,East Flatbush-Rugby,2736,False,0.614
+3094401,Brooklyn,Flatlands,3330,False,0.8298
+3094402,Brooklyn,Flatlands,3314,False,0.8855
+3094600,Brooklyn,East Flatbush-Rugby,1888,False,0.4931
+3095000,Brooklyn,Canarsie,2751,False,0.6011
+3095400,Brooklyn,Canarsie,4340,False,0.5041
+3095600,Brooklyn,Canarsie,4524,False,0.5703
+3095800,Brooklyn,Canarsie,3378,False,0.6421
+3096000,Brooklyn,Canarsie,0,True,0.0
+3096200,Brooklyn,Canarsie,1679,False,0.5826
+3096400,Brooklyn,Canarsie,2469,False,0.4008
+3096600,Brooklyn,Canarsie,2525,False,0.6716
+3096800,Brooklyn,Canarsie,1511,False,0.5537
+3097000,Brooklyn,Canarsie,2696,False,0.6737
+3097400,Brooklyn,Canarsie,2792,False,0.823
+3098200,Brooklyn,Canarsie,4526,False,0.9331
+3098400,Brooklyn,Canarsie,2233,False,0.4421
+3098600,Brooklyn,Canarsie,2857,False,0.4094
+3098800,Brooklyn,Canarsie,3348,False,0.7268
+3099000,Brooklyn,Canarsie,1742,False,0.6049
+3099200,Brooklyn,Canarsie,2483,False,0.6096
+3099400,Brooklyn,Canarsie,2057,False,0.3917
+3099600,Brooklyn,Canarsie,3496,False,0.7796
+3099800,Brooklyn,Canarsie,4005,False,0.4459
+3100400,Brooklyn,Canarsie,3004,False,0.437
+3100600,Brooklyn,Canarsie,2809,False,0.4408
+3100800,Brooklyn,Canarsie,2236,False,0.5695
+3101000,Brooklyn,Canarsie,2293,False,0.5978
+3101200,Brooklyn,Canarsie,2324,False,0.5693
+3101400,Brooklyn,Canarsie,2169,False,0.5214
+3101600,Brooklyn,Canarsie,1710,False,0.6882
+3101800,Brooklyn,Canarsie,2176,False,0.4602
+3102000,Brooklyn,Canarsie,2261,False,0.1875
+3102200,Brooklyn,Canarsie,2364,False,0.4967
+3102400,Brooklyn,Canarsie,2245,False,0.5497
+3102600,Brooklyn,Canarsie,3193,False,0.2512
+3102801,Brooklyn,Canarsie,1610,False,0.3506
+3102802,Brooklyn,Canarsie Park & Pier,0,True,0.0
+3103401,Brooklyn,Canarsie,4379,False,0.8351
+3103402,Brooklyn,Canarsie Park & Pier,0,True,0.0
+3105801,Brooklyn,Spring Creek-Starrett City,6094,False,0.9198
+3105804,Brooklyn,Spring Creek-Starrett City,6831,False,0.9496
+3107001,Brooklyn,Spring Creek-Starrett City,2992,False,0.7849
+3107002,Brooklyn,Shirley Chisholm State Park,0,True,0.0
+3107003,Brooklyn,Spring Creek-Starrett City,0,True,0.0
+3107800,Brooklyn,East New York-New Lots,4667,False,0.7287
+3109800,Brooklyn,East New York-New Lots,2460,False,0.8426
+3110400,Brooklyn,East New York-New Lots,4811,False,0.9329
+3110600,Brooklyn,East New York-New Lots,4994,False,0.9306
+3111000,Brooklyn,East New York-New Lots,3120,False,0.9061
+3111600,Brooklyn,East New York-New Lots,3617,False,0.9034
+3111800,Brooklyn,East New York-New Lots,3953,False,0.7823
+3112000,Brooklyn,East New York-New Lots,3353,False,0.8673
+3112200,Brooklyn,East New York-New Lots,2946,False,0.9114
+3112400,Brooklyn,East New York-New Lots,3938,False,0.8667
+3112600,Brooklyn,East New York-New Lots,4029,False,0.8041
+3112800,Brooklyn,East New York-New Lots,4024,False,0.8549
+3113000,Brooklyn,East New York-New Lots,4087,False,0.861
+3113200,Brooklyn,East New York-New Lots,2315,False,0.6979
+3113400,Brooklyn,East New York (North),2566,False,0.9684
+3114201,Brooklyn,Cypress Hills,1497,False,0.9211
+3114202,Brooklyn,Cypress Hills,3001,False,0.8125
+3114400,Brooklyn,East New York (North),2849,False,0.9171
+3114600,Brooklyn,Cypress Hills,3119,False,0.899
+3115000,Brooklyn,East New York (North),2839,False,0.88
+3115200,Brooklyn,East New York (North),3664,False,0.9009
+3115600,Brooklyn,East New York (North),4320,False,0.9781
+3115800,Brooklyn,East New York (North),3020,False,0.9542
+3116000,Brooklyn,East New York (North),2781,False,0.8669
+3116200,Brooklyn,East New York (North),2728,False,0.7745
+3116400,Brooklyn,East New York (North),4063,False,0.6994
+3116600,Brooklyn,East New York (North),3028,False,0.8747
+3116800,Brooklyn,Cypress Hills,2538,False,0.9101
+3117000,Brooklyn,Cypress Hills,1914,False,0.8292
+3117201,Brooklyn,Cypress Hills,2427,False,0.7467
+3117202,Brooklyn,Cypress Hills,4492,False,0.8627
+3117400,Brooklyn,Cypress Hills,3919,False,0.7077
+3117601,Brooklyn,Cypress Hills,3333,False,0.8424
+3117602,Brooklyn,Cypress Hills,2782,False,0.7737
+3117800,Brooklyn,Cypress Hills,1924,False,0.8791
+3118000,Brooklyn,Highland Park-Cypress Hills Cemeteries (South),0,True,0.0
+3118201,Brooklyn,Cypress Hills,3329,False,0.594
+3118202,Brooklyn,Cypress Hills,3581,False,0.729
+3118400,Brooklyn,Cypress Hills,4899,False,0.814
+3118600,Brooklyn,East New York-City Line,3516,False,0.6836
+3118800,Brooklyn,East New York-City Line,4814,False,0.6887
+3119000,Brooklyn,East New York-City Line,2372,False,0.8391
+3119200,Brooklyn,East New York (North),3421,False,0.7771
+3119400,Brooklyn,East New York (North),5898,False,0.8979
+3119600,Brooklyn,East New York-City Line,5099,False,0.8435
+3119800,Brooklyn,East New York (North),3664,False,0.9158
+3120000,Brooklyn,East New York-City Line,2769,False,0.9257
+3120200,Brooklyn,East New York-City Line,2160,False,0.7074
+3120801,Brooklyn,East New York-City Line,5672,False,0.5638
+3120802,Brooklyn,East New York-City Line,4556,False,0.8264
+3120803,Brooklyn,East New York-City Line,1916,False,0.5488
+3121000,Brooklyn,East New York-City Line,4237,False,0.9487
+3121400,Brooklyn,East New York-City Line,4720,False,0.9091
+3122000,Brooklyn,East New York-City Line,6741,False,0.7625
+3123700,Brooklyn,Bedford-Stuyvesant (West),8372,False,0.576
+3150200,Brooklyn,Windsor Terrace-South Slope,2807,False,0.0947
+3152200,Brooklyn,Flatbush (West)-Ditmas Park-Parkville,3578,False,0.3061
+4000101,Queens,Long Island City-Hunters Point,5006,False,0.3381
+4000102,Queens,Long Island City-Hunters Point,5323,False,0.1272
+4000103,Queens,Long Island City-Hunters Point,0,True,0.0
+4000104,Queens,Long Island City-Hunters Point,261,True,0.0
+4000200,Queens,Woodhaven,2666,False,0.6193
+4000400,Queens,Woodhaven,4692,False,0.7752
+4000600,Queens,Woodhaven,4379,False,0.7794
+4000701,Queens,Long Island City-Hunters Point,3044,False,0.1808
+4000702,Queens,Long Island City-Hunters Point,3660,False,0.1715
+4000800,Queens,Woodhaven,3312,False,0.6201
+4001000,Queens,Woodhaven,4845,False,0.6918
+4001200,Queens,Woodhaven,3816,False,0.7336
+4001400,Queens,Woodhaven,4166,False,0.6642
+4001600,Queens,Woodhaven,2478,False,0.6501
+4001800,Queens,Woodhaven,3058,False,0.6878
+4001901,Queens,Long Island City-Hunters Point,1339,False,0.1978
+4001902,Queens,Long Island City-Hunters Point,4143,False,0.2999
+4001903,Queens,Long Island City-Hunters Point,1525,False,0.308
+4002000,Queens,Woodhaven,1746,False,0.6435
+4002200,Queens,Woodhaven,2587,False,0.8745
+4002400,Queens,Richmond Hill,2437,False,0.8895
+4002500,Queens,Queensbridge-Ravenswood-Dutch Kills,6046,False,0.8948
+4002600,Queens,Richmond Hill,2149,False,0.6497
+4002800,Queens,Richmond Hill,3442,False,0.6277
+4003000,Queens,Woodhaven,1702,False,0.5925
+4003100,Queens,Queensbridge-Ravenswood-Dutch Kills,1189,False,0.7315
+4003200,Queens,Ozone Park (North),1690,False,0.7699
+4003301,Queens,Queensbridge-Ravenswood-Dutch Kills,2675,False,0.2618
+4003302,Queens,Queensbridge-Ravenswood-Dutch Kills,1009,False,0.7583
+4003400,Queens,Ozone Park (North),2563,False,0.8192
+4003600,Queens,Ozone Park (North),3811,False,0.584
+4003700,Queens,Queensbridge-Ravenswood-Dutch Kills,0,True,0.0
+4003800,Queens,Ozone Park (North),2763,False,0.7975
+4003900,Queens,Queensbridge-Ravenswood-Dutch Kills,1363,False,0.7908
+4004001,Queens,Ozone Park (North),2231,False,0.784
+4004002,Queens,Ozone Park,1839,False,0.7674
+4004200,Queens,Ozone Park (North),4187,False,0.6494
+4004300,Queens,Queensbridge-Ravenswood-Dutch Kills,2069,False,0.9739
+4004401,Queens,Ozone Park,4238,False,0.7943
+4004500,Queens,Queensbridge-Ravenswood-Dutch Kills,3145,False,0.526
+4004700,Queens,Queensbridge-Ravenswood-Dutch Kills,3932,False,0.8138
+4005000,Queens,Ozone Park,0,True,0.0
+4005100,Queens,Queensbridge-Ravenswood-Dutch Kills,2294,False,0.7838
+4005200,Queens,Ozone Park (North),2811,False,0.6781
+4005300,Queens,Astoria (Central),5590,False,0.4716
+4005400,Queens,Ozone Park,6433,False,0.7007
+4005500,Queens,Queensbridge-Ravenswood-Dutch Kills,1215,False,0.5762
+4005700,Queens,Astoria (Central),4461,False,0.6522
+4005800,Queens,Ozone Park,6643,False,0.583
+4005900,Queens,Astoria (Central),3956,False,0.6372
+4006100,Queens,Astoria (Central),5474,False,0.3655
+4006201,Queens,Howard Beach-Lindenwood,5920,False,0.4702
+4006202,Queens,Howard Beach-Lindenwood,6739,False,0.607
+4006300,Queens,Astoria (Central),5715,False,0.2635
+4006501,Queens,Astoria (Central),3242,False,0.3423
+4006502,Queens,Astoria (Central),3923,False,0.5279
+4006900,Queens,Astoria (Central),3912,False,0.5805
+4007100,Queens,Astoria (Central),3114,False,0.3567
+4007300,Queens,Astoria (Central),3862,False,0.2249
+4007500,Queens,Astoria (Central),4369,False,0.6973
+4007700,Queens,Old Astoria-Hallets Point,2012,False,0.5531
+4007900,Queens,Old Astoria-Hallets Point,2649,False,0.7496
+4008100,Queens,Old Astoria-Hallets Point,1087,False,0.5883
+4008300,Queens,Old Astoria-Hallets Point,2211,False,0.6758
+4008500,Queens,Queensbridge-Ravenswood-Dutch Kills,1141,False,0.8336
+4008600,Queens,Ozone Park,2830,False,0.5936
+4008700,Queens,Old Astoria-Hallets Point,3144,False,0.9483
+4008800,Queens,Ozone Park,3922,False,0.4385
+4009100,Queens,Old Astoria-Hallets Point,2170,False,0.3854
+4009400,Queens,South Ozone Park,3195,False,0.7684
+4009500,Queens,Astoria (North)-Ditmars-Steinway,2126,False,0.3345
+4009600,Queens,South Ozone Park,3470,False,0.6804
+4009700,Queens,Astoria (North)-Ditmars-Steinway,3997,False,0.2847
+4009800,Queens,South Ozone Park,2759,False,0.6745
+4009900,Queens,Astoria Park,0,True,0.0
+4010000,Queens,South Ozone Park,4247,False,0.4242
+4010100,Queens,Astoria (North)-Ditmars-Steinway,2463,False,0.4332
+4010200,Queens,South Ozone Park,2836,False,0.5879
+4010300,Queens,Astoria (North)-Ditmars-Steinway,4397,False,0.6547
+4010400,Queens,South Ozone Park,3450,False,0.5627
+4010500,Queens,Astoria (North)-Ditmars-Steinway,5073,False,0.7836
+4010600,Queens,South Ozone Park,3774,False,0.8707
+4010701,Queens,Astoria (North)-Ditmars-Steinway,0,True,0.0
+4010800,Queens,South Richmond Hill,3377,False,0.7473
+4011000,Queens,South Richmond Hill,3163,False,0.694
+4011100,Queens,Astoria (North)-Ditmars-Steinway,3108,False,0.4824
+4011200,Queens,Ozone Park (North),2635,False,0.738
+4011300,Queens,Astoria (North)-Ditmars-Steinway,4558,False,0.6184
+4011400,Queens,Ozone Park (North),1636,False,0.6279
+4011500,Queens,Astoria (North)-Ditmars-Steinway,2498,False,0.239
+4011600,Queens,Ozone Park (North),2123,False,0.7231
+4011700,Queens,Astoria (North)-Ditmars-Steinway,3850,False,0.3174
+4011800,Queens,South Richmond Hill,2650,False,0.586
+4011900,Queens,Astoria (North)-Ditmars-Steinway,1516,False,0.4299
+4012000,Queens,South Richmond Hill,2308,False,0.5959
+4012100,Queens,Astoria (North)-Ditmars-Steinway,2041,False,0.3508
+4012200,Queens,Richmond Hill,3520,False,0.807
+4012301,Queens,Astoria (North)-Ditmars-Steinway,2960,False,0.3027
+4012400,Queens,Richmond Hill,3381,False,0.7233
+4012500,Queens,Astoria (North)-Ditmars-Steinway,1557,False,0.3335
+4012601,Queens,Richmond Hill,2970,False,0.6975
+4012602,Queens,Richmond Hill,2781,False,0.6946
+4012800,Queens,Richmond Hill,2281,False,0.7125
+4013000,Queens,Richmond Hill,1861,False,0.6054
+4013200,Queens,Richmond Hill,2031,False,0.7134
+4013400,Queens,Kew Gardens,5536,False,0.7245
+4013500,Queens,Astoria (North)-Ditmars-Steinway,1172,False,0.2099
+4013600,Queens,Kew Gardens,2044,False,0.5792
+4013700,Queens,Astoria (North)-Ditmars-Steinway,1880,False,0.2957
+4013800,Queens,Kew Gardens,3819,False,0.8133
+4014000,Queens,Kew Gardens,3809,False,0.5583
+4014100,Queens,Astoria (East)-Woodside (North),1680,False,0.7918
+4014201,Queens,Richmond Hill,4535,False,0.7922
+4014202,Queens,Richmond Hill,2644,False,0.8418
+4014300,Queens,Astoria (East)-Woodside (North),3876,False,0.6659
+4014400,Queens,Richmond Hill,1810,False,0.8966
+4014500,Queens,Astoria (East)-Woodside (North),2585,False,0.4512
+4014700,Queens,Astoria (East)-Woodside (North),2863,False,0.6587
+4014800,Queens,South Richmond Hill,1654,False,0.6077
+4014900,Queens,Astoria (East)-Woodside (North),2152,False,0.3588
+4015000,Queens,South Richmond Hill,2435,False,0.5868
+4015100,Queens,Astoria (East)-Woodside (North),2832,False,0.4632
+4015200,Queens,South Richmond Hill,2851,False,0.9477
+4015300,Queens,Astoria (East)-Woodside (North),1884,False,0.5229
+4015400,Queens,South Richmond Hill,1961,False,0.7083
+4015500,Queens,Astoria (East)-Woodside (North),2219,False,0.2982
+4015600,Queens,South Richmond Hill,3037,False,0.6151
+4015700,Queens,Astoria (East)-Woodside (North),1313,False,0.7195
+4015801,Queens,South Ozone Park,3673,False,0.6524
+4015802,Queens,South Ozone Park,5126,False,0.7889
+4015900,Queens,Astoria (East)-Woodside (North),3250,False,0.6231
+4016100,Queens,Astoria (East)-Woodside (North),2589,False,0.7385
+4016300,Queens,Astoria (East)-Woodside (North),3675,False,0.8536
+4016400,Queens,South Ozone Park,3954,False,0.6851
+4016600,Queens,South Ozone Park,4002,False,0.7442
+4016800,Queens,South Ozone Park,3598,False,0.6094
+4016900,Queens,Sunnyside,5893,False,0.4915
+4017000,Queens,South Ozone Park,2674,False,0.649
+4017101,Queens,Sunnyside Yards (South),0,True,0.0
+4017102,Queens,Sunnyside Yards (North),35,True,0.0
+4017200,Queens,South Ozone Park,2129,False,0.5495
+4017400,Queens,South Ozone Park,2483,False,0.7093
+4017600,Queens,South Ozone Park,2255,False,0.6796
+4017800,Queens,South Ozone Park,2291,False,0.5716
+4017901,Queens,Sunnyside,1122,False,0.7399
+4017902,Queens,Sunnyside,11,False,0.0006
+4018000,Queens,South Ozone Park,1205,False,0.8152
+4018101,Queens,Sunnyside,4024,False,0.6767
+4018102,Queens,Sunnyside,3389,False,0.3725
+4018200,Queens,Baisley Park,2695,False,0.7106
+4018300,Queens,Sunnyside,5673,False,0.5178
+4018401,Queens,Baisley Park,2158,False,0.6594
+4018402,Queens,Baisley Park,2628,False,0.7418
+4018501,Queens,Sunnyside,3429,False,0.5358
+4018502,Queens,Sunnyside,3152,False,0.3757
+4018600,Queens,Baisley Park,2024,False,0.7018
+4018700,Queens,Sunnyside,2928,False,0.5718
+4018800,Queens,Baisley Park,1363,False,0.7319
+4018900,Queens,Sunnyside,3401,False,0.6999
+4019000,Queens,Baisley Park,2706,False,0.528
+4019200,Queens,Baisley Park,2225,False,0.6087
+4019400,Queens,South Jamaica,3185,False,0.6566
+4019600,Queens,South Jamaica,3374,False,0.7608
+4019800,Queens,South Jamaica,2989,False,0.7051
+4019901,Queens,Sunnyside,539,False,0.6459
+4019902,Queens,Sunnyside,7,True,0.0
+4019903,Queens,Sunnyside,0,True,0.0
+4020200,Queens,South Jamaica,1776,False,0.5809
+4020400,Queens,Jamaica,2191,False,0.8543
+4020500,Queens,Sunnyside,1300,False,0.8827
+4020600,Queens,Jamaica,1729,False,0.6893
+4020800,Queens,Jamaica,3272,False,0.9192
+4021200,Queens,Jamaica,2977,False,0.9228
+4021400,Queens,Jamaica Hills-Briarwood,6025,False,0.9163
+4021601,Queens,Kew Gardens,2838,False,0.5381
+4021602,Queens,Kew Gardens,1784,False,0.8682
+4021603,Queens,Kew Gardens,0,True,0.0
+4021900,Queens,Maspeth,0,True,0.0
+4022001,Queens,Jamaica Hills-Briarwood,6630,False,0.5876
+4022002,Queens,Jamaica Hills-Briarwood,7406,False,0.6499
+4022900,Queens,Calvary & Mount Zion Cemeteries,0,True,0.0
+4023000,Queens,Jamaica Hills-Briarwood,1993,False,0.5442
+4023200,Queens,Jamaica Hills-Briarwood,5923,False,0.7695
+4023501,Queens,Sunnyside,4382,False,0.7452
+4023502,Queens,Sunnyside,2885,False,0.6159
+4023600,Queens,Jamaica,3377,False,0.8785
+4023800,Queens,Jamaica,5278,False,0.9074
+4024000,Queens,Jamaica,7150,False,0.9671
+4024300,Queens,Woodside,5203,False,0.5581
+4024500,Queens,Woodside,5095,False,0.7962
+4024600,Queens,Jamaica,0,True,0.0
+4024700,Queens,Woodside,1438,False,0.6657
+4024900,Queens,Woodside,4804,False,0.8332
+4025100,Queens,Woodside,6080,False,0.5674
+4025301,Queens,Sunnyside,4385,False,0.6651
+4025302,Queens,Sunnyside,3417,False,0.7777
+4025401,Queens,South Jamaica,4807,False,0.8022
+4025402,Queens,South Jamaica,6595,False,0.9045
+4025500,Queens,Woodside,1612,False,0.741
+4025700,Queens,Woodside,1660,False,0.6845
+4025800,Queens,South Jamaica,2212,False,0.6336
+4025900,Queens,Woodside,3542,False,0.5733
+4026000,Queens,South Jamaica,2984,False,0.8133
+4026100,Queens,Woodside,7642,False,0.7328
+4026200,Queens,South Jamaica,1505,False,0.575
+4026300,Queens,Woodside,5360,False,0.6904
+4026400,Queens,South Jamaica,2695,False,0.9011
+4026501,Queens,Elmhurst,2936,False,0.6591
+4026502,Queens,Woodside,1220,False,0.7285
+4026600,Queens,South Jamaica,1817,False,0.9102
+4026700,Queens,Elmhurst,5488,False,0.8395
+4026901,Queens,Elmhurst,5089,False,0.7631
+4026902,Queens,Elmhurst,3868,False,0.8834
+4027000,Queens,South Jamaica,2232,False,0.6463
+4027101,Queens,Elmhurst,5389,False,0.9258
+4027102,Queens,Elmhurst,3425,False,0.6948
+4027200,Queens,Baisley Park,2210,False,0.5609
+4027301,Queens,Jackson Heights,3158,False,0.927
+4027302,Queens,Jackson Heights,4607,False,0.9502
+4027400,Queens,Baisley Park,1934,False,0.3681
+4027500,Queens,Jackson Heights,6759,False,0.8275
+4027600,Queens,Baisley Park,1593,False,0.5777
+4027701,Queens,Jackson Heights,3704,False,0.8755
+4027702,Queens,Jackson Heights,4132,False,0.6901
+4027800,Queens,Baisley Park,2539,False,0.8713
+4027900,Queens,Jackson Heights,7403,False,0.8686
+4028000,Queens,Baisley Park,1460,False,0.5275
+4028100,Queens,Jackson Heights,6085,False,0.6718
+4028200,Queens,Baisley Park,2116,False,0.5155
+4028300,Queens,Jackson Heights,7721,False,0.9127
+4028400,Queens,Baisley Park,4333,False,0.5376
+4028500,Queens,Jackson Heights,5036,False,0.7142
+4028700,Queens,Jackson Heights,7003,False,0.7665
+4028801,Queens,Baisley Park,2830,False,0.6328
+4028802,Queens,Baisley Park,2195,False,0.5254
+4028803,Queens,Baisley Park,0,True,0.0
+4028900,Queens,Jackson Heights,5631,False,0.7397
+4029100,Queens,Jackson Heights,6262,False,0.9142
+4029300,Queens,Woodside,1234,False,0.7028
+4029400,Queens,Springfield Gardens (North)-Rochdale Village,7340,False,0.6081
+4029500,Queens,Astoria (East)-Woodside (North),3962,False,0.4699
+4029700,Queens,Astoria (East)-Woodside (North),1925,False,0.3103
+4029900,Queens,St. Michael's Cemetery,0,True,0.0
+4030600,Queens,Springfield Gardens (South)-Brookville,4918,False,0.6351
+4030903,Queens,Jackson Heights,5083,False,0.7089
+4030904,Queens,Jackson Heights,2691,False,0.7749
+4030905,Queens,Jackson Heights,2860,False,0.7646
+4030906,Queens,Jackson Heights,3334,False,0.838
+4031700,Queens,Astoria (North)-Ditmars-Steinway,5359,False,0.5012
+4032000,Queens,Springfield Gardens (South)-Brookville,5220,False,0.7425
+4032700,Queens,Jackson Heights,3449,False,0.8465
+4032800,Queens,Laurelton,2888,False,0.6271
+4032900,Queens,East Elmhurst,3253,False,0.7566
+4033000,Queens,Springfield Gardens (North)-Rochdale Village,7612,False,0.5157
+4033100,Queens,LaGuardia Airport,0,True,0.0
+4033401,Queens,Springfield Gardens (North)-Rochdale Village,4065,False,0.4651
+4033403,Queens,Springfield Gardens (North)-Rochdale Village,4630,False,0.7855
+4033404,Queens,Springfield Gardens (North)-Rochdale Village,5527,False,0.8013
+4033405,Queens,Springfield Gardens (North)-Rochdale Village,2675,False,0.5975
+4033700,Queens,Jackson Heights,2359,False,0.552
+4033900,Queens,Jackson Heights,2773,False,0.7688
+4034700,Queens,East Elmhurst,2923,False,0.8954
+4035100,Queens,Jackson Heights,3653,False,0.8492
+4035200,Queens,St. Albans,2949,False,0.4649
+4035300,Queens,East Elmhurst,2224,False,0.6842
+4035700,Queens,East Elmhurst,4037,False,0.943
+4035800,Queens,Laurelton,4887,False,0.6863
+4036100,Queens,East Elmhurst,2141,False,0.8161
+4036300,Queens,East Elmhurst,2003,False,0.8743
+4036500,Queens,East Elmhurst,2697,False,0.822
+4036600,Queens,St. Albans,2878,False,0.5261
+4036700,Queens,East Elmhurst,2157,False,0.8184
+4036800,Queens,St. Albans,2692,False,0.4467
+4037100,Queens,East Elmhurst,1289,False,0.6496
+4037300,Queens,East Elmhurst,2293,False,0.7823
+4037501,Queens,Corona,1600,False,0.9019
+4037502,Queens,North Corona,2710,False,0.8829
+4037600,Queens,St. Albans,6794,False,0.536
+4037700,Queens,North Corona,4141,False,0.9028
+4037900,Queens,North Corona,7012,False,0.834
+4038100,Queens,North Corona,7058,False,0.8214
+4038301,Queens,Flushing-Willets Point,0,True,0.0
+4038302,Queens,Flushing Meadows-Corona Park,0,True,0.0
+4038400,Queens,St. Albans,2490,False,0.5526
+4039400,Queens,St. Albans,3180,False,0.571
+4039800,Queens,St. Albans,1792,False,0.3101
+4039901,Queens,Corona,2560,False,0.8253
+4039902,Queens,North Corona,1700,False,0.9745
+4040000,Queens,St. Albans,1704,False,0.4324
+4040101,Queens,Corona,3159,False,0.7106
+4040102,Queens,North Corona,5172,False,0.8764
+4040200,Queens,St. Albans,1706,False,0.1949
+4040301,Queens,Corona,3141,False,0.895
+4040302,Queens,North Corona,4401,False,0.8285
+4040400,Queens,St. Albans,4343,False,0.7222
+4040501,Queens,Corona,1070,False,0.7576
+4040502,Queens,North Corona,2301,False,0.7768
+4040701,Queens,Corona,3881,False,0.8542
+4040702,Queens,North Corona,4793,False,0.8104
+4040901,Queens,Corona,2179,False,0.695
+4040902,Queens,North Corona,3640,False,0.8211
+4041100,Queens,Corona,4376,False,0.7302
+4041300,Queens,Corona,5070,False,0.8832
+4041400,Queens,South Jamaica,4882,False,0.7555
+4041500,Queens,Corona,4787,False,0.8614
+4042400,Queens,St. Albans,2491,False,0.6361
+4042600,Queens,St. Albans,458,True,0.0
+4042700,Queens,Corona,4859,False,0.9097
+4043200,Queens,St. Albans,1339,False,0.4991
+4043400,Queens,St. Albans,1852,False,0.4579
+4043701,Queens,Corona,3229,False,0.9509
+4043702,Queens,Corona,8641,False,0.9289
+4043900,Queens,Corona,3377,False,0.9013
+4044000,Queens,South Jamaica,4503,False,0.7056
+4044301,Queens,Corona,3658,False,0.9884
+4044302,Queens,Corona,4272,False,0.8905
+4044400,Queens,Jamaica,4405,False,0.9587
+4044601,Queens,Jamaica,3835,False,0.9454
+4044602,Queens,Jamaica,5466,False,0.9753
+4044800,Queens,Jamaica Hills-Briarwood,2976,False,0.7899
+4045000,Queens,Jamaica Hills-Briarwood,2272,False,0.4807
+4045200,Queens,Jamaica Hills-Briarwood,1178,False,0.7783
+4045400,Queens,Jamaica Hills-Briarwood,5252,False,0.9342
+4045500,Queens,Corona,13798,False,0.8958
+4045600,Queens,Jamaica Hills-Briarwood,1369,False,0.6368
+4045700,Queens,Elmhurst,3849,False,0.6779
+4045800,Queens,Jamaica Estates-Holliswood,2420,False,0.6115
+4045900,Queens,Elmhurst,4357,False,0.8038
+4046000,Queens,Jamaica,6043,False,0.8846
+4046100,Queens,Elmhurst,2429,False,0.8756
+4046200,Queens,Jamaica,6099,False,0.9076
+4046300,Queens,Elmhurst,3791,False,0.8224
+4046400,Queens,Jamaica Estates-Holliswood,2142,False,0.7984
+4046500,Queens,Elmhurst,4618,False,0.7994
+4046600,Queens,Jamaica Estates-Holliswood,4631,False,0.8952
+4046700,Queens,Elmhurst,6202,False,0.9532
+4046800,Queens,Jamaica,3801,False,0.769
+4046901,Queens,Elmhurst,4961,False,0.889
+4046902,Queens,Elmhurst,4194,False,0.7939
+4047000,Queens,Jamaica,3637,False,0.9422
+4047100,Queens,Elmhurst,4486,False,0.8121
+4047200,Queens,Jamaica Estates-Holliswood,3945,False,0.6988
+4047300,Queens,Elmhurst,4383,False,0.5997
+4047500,Queens,Elmhurst,5178,False,0.7693
+4047600,Queens,Jamaica Estates-Holliswood,1496,False,0.4837
+4047801,Queens,Jamaica Estates-Holliswood,3794,False,0.7711
+4047802,Queens,Hollis,1186,False,0.4257
+4047900,Queens,Elmhurst,5829,False,0.8517
+4048000,Queens,Hollis,2512,False,0.7802
+4048100,Queens,Elmhurst,7140,False,0.9698
+4048200,Queens,Hollis,1414,False,0.7644
+4048301,Queens,Elmhurst,2105,False,0.6735
+4048302,Queens,Woodside,2300,False,0.7901
+4048400,Queens,Hollis,4806,False,0.5355
+4048500,Queens,Elmhurst,4255,False,0.7374
+4048900,Queens,Woodside,1609,False,0.7298
+4049201,Queens,Jamaica Estates-Holliswood,3325,False,0.7456
+4049202,Queens,Queens Village,2532,False,0.4676
+4049301,Queens,Maspeth,2467,False,0.6562
+4049302,Queens,Maspeth,2992,False,0.9403
+4049500,Queens,Maspeth,1713,False,0.4128
+4049600,Queens,Queens Village,3451,False,0.5081
+4049700,Queens,Maspeth,2883,False,0.692
+4049900,Queens,Elmhurst,5705,False,0.8059
+4050000,Queens,Hollis,4850,False,0.8918
+4050201,Queens,Hollis,1645,False,0.4288
+4050202,Queens,Hollis,1301,False,0.7539
+4050400,Queens,St. Albans,1775,False,0.6969
+4050500,Queens,Middle Village,1895,False,0.452
+4050600,Queens,Hollis,1538,False,0.3214
+4050700,Queens,Middle Village,3717,False,0.6653
+4050800,Queens,Hollis,2032,False,0.6722
+4051000,Queens,Hollis,1945,False,0.5328
+4051100,Queens,Maspeth,2562,False,0.5193
+4051200,Queens,Queens Village,2724,False,0.4725
+4051300,Queens,Maspeth,2843,False,0.5364
+4051500,Queens,Maspeth,3565,False,0.4476
+4051600,Queens,Queens Village,2186,False,0.5478
+4051700,Queens,Maspeth,1816,False,0.3151
+4051800,Queens,St. Albans,2602,False,0.595
+4052000,Queens,St. Albans,1457,False,0.698
+4052100,Queens,Maspeth,2059,False,0.5604
+4052200,Queens,St. Albans,1965,False,0.6022
+4052400,Queens,St. Albans,2309,False,0.5395
+4052500,Queens,Maspeth,2647,False,0.5332
+4052600,Queens,St. Albans,2393,False,0.4864
+4052800,Queens,St. Albans,1543,False,0.266
+4053000,Queens,St. Albans,2662,False,0.3965
+4053100,Queens,Maspeth,3638,False,0.6473
+4053200,Queens,St. Albans,2245,False,0.568
+4053401,Queens,Cambria Heights,2048,False,0.4664
+4053501,Queens,Maspeth,1372,False,0.4934
+4053502,Queens,Maspeth,0,True,0.0
+4053601,Queens,Queens Village,2073,False,0.9401
+4053800,Queens,Queens Village,1656,False,0.5231
+4053901,Queens,Ridgewood,4427,False,0.4758
+4053902,Queens,Ridgewood,170,False,0.1187
+4054000,Queens,Queens Village,4214,False,0.7589
+4054200,Queens,Queens Village,5999,False,0.6819
+4054500,Queens,Ridgewood,4061,False,0.5851
+4054700,Queens,Ridgewood,5163,False,0.6539
+4054800,Queens,Queens Village,2635,False,0.5009
+4054900,Queens,Ridgewood,6139,False,0.788
+4055100,Queens,Ridgewood,4466,False,0.657
+4055200,Queens,Queens Village,3016,False,0.8583
+4055300,Queens,Ridgewood,3114,False,0.7062
+4055400,Queens,Queens Village,2786,False,0.5417
+4055500,Queens,Ridgewood,2430,False,0.7268
+4055600,Queens,Queens Village,2580,False,0.4402
+4055700,Queens,Ridgewood,4289,False,0.5294
+4055800,Queens,Queens Village,1999,False,0.6374
+4055900,Queens,Ridgewood,1149,False,0.7863
+4056000,Queens,Queens Village,1791,False,0.6062
+4056100,Queens,Highland Park-Cypress Hills Cemeteries (North),20,True,0.0
+4056200,Queens,Queens Village,1573,False,0.394
+4056400,Queens,Queens Village,1216,False,0.6847
+4056500,Queens,Glendale,1739,False,0.5697
+4056600,Queens,Queens Village,1454,False,0.6129
+4056700,Queens,Glendale,5430,False,0.459
+4056800,Queens,Queens Village,5310,False,0.7513
+4057700,Queens,Glendale,3641,False,0.7593
+4057900,Queens,Glendale,1591,False,0.5535
+4058000,Queens,Queens Village,4407,False,0.4946
+4058100,Queens,Ridgewood,3264,False,0.6381
+4058200,Queens,Queens Village,5440,False,0.6148
+4058300,Queens,Ridgewood,3718,False,0.3828
+4058500,Queens,Ridgewood,4737,False,0.448
+4058700,Queens,Ridgewood,3532,False,0.4545
+4058900,Queens,Ridgewood,5053,False,0.6608
+4059000,Queens,Cambria Heights,1401,False,0.2037
+4059100,Queens,Ridgewood,5735,False,0.5898
+4059200,Queens,Cambria Heights,1624,False,0.4233
+4059300,Queens,Ridgewood,4274,False,0.4978
+4059400,Queens,Cambria Heights,1871,False,0.204
+4059501,Queens,Ridgewood,1929,False,0.464
+4059502,Queens,Maspeth,3130,False,0.7893
+4059600,Queens,Cambria Heights,1531,False,0.5604
+4059800,Queens,Cambria Heights,1882,False,0.3295
+4059900,Queens,Maspeth,1231,False,0.5881
+4060000,Queens,Cambria Heights,1118,False,0.1825
+4060100,Queens,Maspeth,2512,False,0.6414
+4060300,Queens,Maspeth,2050,False,0.5866
+4060600,Queens,Cambria Heights,1222,False,0.2947
+4060701,Queens,Mount Olivet & All Faiths Cemeteries,14,False,0.0002
+4060800,Queens,Cambria Heights,1536,False,0.2582
+4061000,Queens,Cambria Heights,1528,False,0.1766
+4061200,Queens,Cambria Heights,2204,False,0.285
+4061301,Queens,Ridgewood,5877,False,0.6648
+4061302,Queens,Middle Village Cemetery,0,True,0.0
+4061400,Queens,Cambria Heights,1493,False,0.4455
+4061601,Queens,Laurelton,2735,False,0.6033
+4061602,Queens,Rosedale,1111,False,0.1941
+4061800,Queens,Laurelton,1886,False,0.371
+4061900,Queens,Middle Village,3657,False,0.1911
+4062000,Queens,Laurelton,1607,False,0.3077
+4062100,Queens,Middle Village,2938,False,0.5071
+4062200,Queens,Cambria Heights,2195,False,0.4187
+4062300,Queens,Glendale,2210,False,0.4003
+4062400,Queens,Montefiore Cemetery,0,True,0.0
+4062500,Queens,Glendale,2388,False,0.3885
+4062600,Queens,Laurelton,3106,False,0.4162
+4062700,Queens,Glendale,2861,False,0.6362
+4062900,Queens,Glendale,3494,False,0.8123
+4063000,Queens,Laurelton,1629,False,0.0922
+4063200,Queens,Laurelton,2596,False,0.1922
+4063301,Queens,Glendale,1562,False,0.3809
+4063302,Queens,Glendale,1857,False,0.2133
+4063500,Queens,Glendale,2617,False,0.6342
+4063700,Queens,Glendale,3672,False,0.2519
+4063800,Queens,Rosedale,3487,False,0.5992
+4063900,Queens,Glendale,3195,False,0.4769
+4064101,Queens,Woodhaven,2537,False,0.5433
+4064102,Queens,Forest Park,0,True,0.0
+4064500,Queens,Forest Hills,2001,False,0.5963
+4064600,Queens,Laurelton,3528,False,0.3877
+4065000,Queens,Laurelton,2915,False,0.3229
+4065401,Queens,Rosedale,3867,False,0.3942
+4065402,Queens,Springfield Gardens (South)-Brookville,23,False,0.0
+4065501,Queens,St. John Cemetery,0,True,0.0
+4065600,Queens,Rosedale,4754,False,0.4295
+4065702,Queens,Middle Village,1376,False,0.4442
+4065703,Queens,Middle Village,3057,False,0.3419
+4065900,Queens,Middle Village,2066,False,0.1738
+4066000,Queens,Rosedale,3365,False,0.4615
+4066100,Queens,Middle Village,1689,False,0.1247
+4066301,Queens,Middle Village,2940,False,0.2248
+4066302,Queens,Middle Village,0,True,0.0
+4066401,Queens,Rosedale,2029,False,0.4436
+4066402,Queens,Rosedale,2593,False,0.3185
+4066403,Queens,Rosedale,5963,False,0.5338
+4066404,Queens,Springfield Gardens (South)-Brookville,0,True,0.0
+4066501,Queens,Middle Village,4333,False,0.3474
+4066701,Queens,Maspeth,2894,False,0.3122
+4066900,Queens,Maspeth,1625,False,0.1871
+4067100,Queens,Middle Village,2684,False,0.1386
+4067700,Queens,Middle Village,1934,False,0.2634
+4067900,Queens,Middle Village,4812,False,0.9279
+4068000,Queens,Springfield Gardens (South)-Brookville,5726,False,0.5843
+4068200,Queens,Laurelton,1141,False,0.4189
+4068300,Queens,Elmhurst,4332,False,0.8386
+4068700,Queens,Rego Park,4354,False,0.7813
+4069000,Queens,Springfield Gardens (South)-Brookville,4213,False,0.721
+4069300,Queens,Rego Park,3119,False,0.7184
+4069400,Queens,Springfield Gardens (South)-Brookville,3607,False,0.4961
+4069500,Queens,Rego Park,2381,False,0.6458
+4069701,Queens,Rego Park,4299,False,0.5822
+4069702,Queens,Rego Park,4351,False,0.764
+4070300,Queens,Rego Park,2045,False,0.472
+4070700,Queens,Forest Hills,2755,False,0.3137
+4070900,Queens,Forest Hills,3161,False,0.4623
+4071100,Queens,Forest Hills,6133,False,0.3058
+4071303,Queens,Forest Hills,5854,False,0.2552
+4071304,Queens,Forest Hills,6275,False,0.6748
+4071305,Queens,Forest Hills,5108,False,0.3202
+4071306,Queens,Forest Hills,7482,False,0.5246
+4071600,Queens,John F. Kennedy International Airport,0,True,0.0
+4071701,Queens,Rego Park,5438,False,0.7176
+4071702,Queens,Rego Park,4287,False,0.6083
+4071900,Queens,Forest Hills,2911,False,0.7764
+4072100,Queens,Forest Hills,4781,False,0.7169
+4072300,Queens,Forest Hills,2189,False,0.4661
+4072900,Queens,Forest Hills,1471,False,0.143
+4073100,Queens,Forest Hills,1658,False,0.2744
+4073700,Queens,Forest Hills,2233,False,0.5001
+4073900,Queens,Forest Hills,5597,False,0.5569
+4074100,Queens,Forest Hills,3131,False,0.5393
+4074300,Queens,Forest Hills,4423,False,0.6412
+4074500,Queens,Forest Hills,3814,False,0.6539
+4074700,Queens,Forest Hills,3540,False,0.7252
+4074900,Queens,Forest Hills,1412,False,0.1287
+4075701,Queens,Forest Hills,4877,False,0.2896
+4075702,Queens,Forest Hills,5866,False,0.6203
+4076901,Queens,Forest Hills,4672,False,0.3807
+4076902,Queens,Forest Hills,1168,False,0.2542
+4077300,Queens,Kew Gardens,2136,False,0.4451
+4077500,Queens,Kew Gardens,2201,False,0.3647
+4077902,Queens,Kew Gardens Hills,5062,False,0.4913
+4077903,Queens,Kew Gardens Hills,3418,False,0.5385
+4077904,Queens,Kew Gardens Hills,6281,False,0.5946
+4077905,Queens,Kew Gardens Hills,2851,False,0.6313
+4077906,Queens,Kew Gardens Hills,3655,False,0.6283
+4077907,Queens,Kew Gardens Hills,3521,False,0.9207
+4077908,Queens,Kew Gardens Hills,3267,False,0.8256
+4078800,Queens,Baisley Park,2082,False,0.3394
+4079000,Queens,Baisley Park,2745,False,0.6532
+4079200,Queens,Baisley Park,2675,False,0.6678
+4079300,Queens,Mount Hebron & Cedar Grove Cemeteries,0,True,0.0
+4079701,Queens,Flushing-Willets Point,6505,False,0.8802
+4079702,Queens,Flushing-Willets Point,4026,False,0.8287
+4079900,Queens,Queensboro Hill,3401,False,0.8519
+4080301,Queens,Queensboro Hill,3441,False,0.6383
+4080302,Queens,Queensboro Hill,3567,False,0.6935
+4080900,Queens,Kew Gardens Hills,7434,False,0.6937
+4081400,Queens,South Ozone Park,4971,False,0.7623
+4081800,Queens,South Ozone Park,4239,False,0.7043
+4083700,Queens,Queensboro Hill,5531,False,0.7148
+4083800,Queens,South Ozone Park,5904,False,0.4621
+4084000,Queens,South Ozone Park,7216,False,0.6005
+4084500,Queens,East Flushing,4984,False,0.9648
+4084601,Queens,South Ozone Park,3081,False,0.3455
+4084602,Queens,South Ozone Park,1201,False,0.7376
+4084901,Queens,Flushing-Willets Point,2400,False,0.8914
+4084902,Queens,Flushing-Willets Point,4086,False,0.9669
+4085300,Queens,Flushing-Willets Point,5742,False,0.8696
+4085500,Queens,Flushing-Willets Point,7041,False,0.8739
+4085700,Queens,Flushing-Willets Point,5033,False,0.9209
+4085900,Queens,Flushing-Willets Point,5465,False,0.8291
+4086100,Queens,East Flushing,2282,False,0.7648
+4086300,Queens,Murray Hill-Broadway Flushing,6807,False,0.7969
+4086400,Queens,South Ozone Park,2827,False,0.7133
+4086500,Queens,Flushing-Willets Point,4333,False,0.9719
+4086900,Queens,Flushing-Willets Point,1693,False,0.826
+4087100,Queens,Flushing-Willets Point,3589,False,0.8897
+4088400,Queens,Howard Beach-Lindenwood,9187,False,0.3288
+4088902,Queens,Flushing-Willets Point,5580,False,0.7482
+4088903,Queens,Murray Hill-Broadway Flushing,5266,False,0.5166
+4089201,Queens,Howard Beach-Lindenwood,9069,False,0.382
+4089202,Queens,Spring Creek Park,0,True,0.0
+4090700,Queens,College Point,1590,False,0.7507
+4091602,Queens,Jacob Riis Park-Fort Tilden-Breezy Point Tip,0,True,0.0
+4091603,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,3782,False,0.1042
+4091604,Queens,Jacob Riis Park-Fort Tilden-Breezy Point Tip,0,True,0.0
+4091800,Queens,Jacob Riis Park-Fort Tilden-Breezy Point Tip,13,True,0.0
+4091900,Queens,College Point,5776,False,0.9566
+4092200,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,2273,False,0.0825
+4092500,Queens,College Point,3611,False,0.8509
+4092800,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,3925,False,0.0221
+4092900,Queens,College Point,7750,False,0.6245
+4093401,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,4094,False,0.4197
+4093402,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,4378,False,0.6208
+4093800,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,5289,False,0.8197
+4093900,Queens,College Point,6245,False,0.4516
+4094201,Queens,Rockaway Beach-Arverne-Edgemere,3343,False,0.68
+4094202,Queens,Rockaway Beach-Arverne-Edgemere,6057,False,0.9738
+4094203,Queens,Rockaway Beach-Arverne-Edgemere,6701,False,0.7131
+4094500,Queens,College Point,4081,False,0.6766
+4094700,Queens,College Point,2324,False,0.6262
+4095400,Queens,Rockaway Beach-Arverne-Edgemere,6823,False,0.8576
+4096400,Queens,Rockaway Beach-Arverne-Edgemere,7271,False,0.6682
+4097202,Queens,Rockaway Beach-Arverne-Edgemere,3689,False,0.949
+4097204,Queens,Rockaway Beach-Arverne-Edgemere,4094,False,0.9348
+4097205,Queens,Rockaway Beach-Arverne-Edgemere,3645,False,0.9584
+4097206,Queens,Rockaway Beach-Arverne-Edgemere,2923,False,0.8935
+4097207,Queens,Rockaway Community Park,0,True,0.0
+4097300,Queens,Whitestone-Beechhurst,2347,False,0.305
+4098100,Queens,Whitestone-Beechhurst,2273,False,0.549
+4098700,Queens,Whitestone-Beechhurst,2806,False,0.3257
+4099100,Queens,Whitestone-Beechhurst,7812,False,0.41
+4099200,Queens,Far Rockaway-Bayswater,4402,False,0.9703
+4099701,Queens,Bay Terrace-Clearview,2880,False,0.3446
+4099703,Queens,Bay Terrace-Clearview,3990,False,0.4577
+4099704,Queens,Bay Terrace-Clearview,7453,False,0.4822
+4099705,Queens,Bay Terrace-Clearview,2698,False,0.084
+4099801,Queens,Far Rockaway-Bayswater,9308,False,0.8585
+4099802,Queens,Far Rockaway-Bayswater,6489,False,0.9793
+4099900,Queens,Fort Totten,0,True,0.0
+4100801,Queens,Far Rockaway-Bayswater,3042,False,0.5172
+4100803,Queens,Far Rockaway-Bayswater,4081,False,0.9051
+4100804,Queens,Far Rockaway-Bayswater,4952,False,0.4143
+4101002,Queens,Far Rockaway-Bayswater,5393,False,0.9156
+4101003,Queens,Far Rockaway-Bayswater,4279,False,0.9072
+4101004,Queens,Far Rockaway-Bayswater,7499,False,0.8912
+4101700,Queens,Bay Terrace-Clearview,6724,False,0.5995
+4102900,Queens,Whitestone-Beechhurst,3931,False,0.3953
+4103201,Queens,Far Rockaway-Bayswater,7226,False,0.912
+4103202,Queens,Far Rockaway-Bayswater,8397,False,0.8964
+4103300,Queens,Whitestone-Beechhurst,4784,False,0.6545
+4103900,Queens,Whitestone-Beechhurst,7132,False,0.6068
+4104700,Queens,Murray Hill-Broadway Flushing,7009,False,0.6477
+4105900,Queens,Murray Hill-Broadway Flushing,3948,False,0.4554
+4107201,Queens,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,2429,False,0.4522
+4107202,Queens,Jamaica Bay (East),0,True,0.0
+4108500,Queens,Auburndale,2584,False,0.58
+4109300,Queens,Bayside,3123,False,0.4071
+4109700,Queens,Bayside,1726,False,0.3674
+4109900,Queens,Auburndale,3471,False,0.7471
+4111300,Queens,Bayside,2636,False,0.3691
+4112300,Queens,Bayside,2226,False,0.5659
+4112900,Queens,Bayside,2327,False,0.7102
+4113300,Queens,Auburndale,1416,False,0.278
+4113900,Queens,Auburndale,3997,False,0.6813
+4114100,Queens,Murray Hill-Broadway Flushing,2491,False,0.2453
+4114700,Queens,Murray Hill-Broadway Flushing,1910,False,0.5908
+4115100,Queens,Murray Hill-Broadway Flushing,839,False,0.3284
+4115500,Queens,Murray Hill-Broadway Flushing,2384,False,0.7602
+4115700,Queens,Murray Hill-Broadway Flushing,3221,False,0.858
+4115900,Queens,Murray Hill-Broadway Flushing,4209,False,0.8561
+4116100,Queens,Flushing-Willets Point,3867,False,0.8977
+4116301,Queens,Murray Hill-Broadway Flushing,4771,False,0.939
+4116302,Queens,Murray Hill-Broadway Flushing,4036,False,0.8268
+4116700,Queens,Murray Hill-Broadway Flushing,2083,False,0.9264
+4117100,Queens,Murray Hill-Broadway Flushing,2510,False,0.8581
+4117500,Queens,Murray Hill-Broadway Flushing,4541,False,0.6423
+4118100,Queens,Auburndale,1734,False,0.5267
+4118500,Queens,East Flushing,1930,False,0.8302
+4118700,Queens,East Flushing,2497,False,0.896
+4118900,Queens,East Flushing,1857,False,0.6294
+4119100,Queens,East Flushing,2944,False,0.6963
+4119300,Queens,East Flushing,2058,False,0.6756
+4119500,Queens,East Flushing,1559,False,0.4832
+4119900,Queens,East Flushing,1618,False,0.5512
+4120100,Queens,East Flushing,1416,False,0.7526
+4120300,Queens,East Flushing,1684,False,0.5714
+4120500,Queens,East Flushing,2748,False,0.9789
+4120701,Queens,East Flushing,3191,False,0.6513
+4120702,Queens,East Flushing,0,True,0.0
+4121100,Queens,Kissena Park,0,True,0.0
+4121500,Queens,Queensboro Hill,4804,False,0.6543
+4122300,Queens,Fresh Meadows-Utopia,3152,False,0.5199
+4122702,Queens,Pomonok-Electchester-Hillcrest,6454,False,0.9644
+4122703,Queens,Pomonok-Electchester-Hillcrest,7738,False,0.5621
+4122704,Queens,Pomonok-Electchester-Hillcrest,4590,False,0.5069
+4124100,Queens,Pomonok-Electchester-Hillcrest,3978,False,0.4756
+4124700,Queens,Pomonok-Electchester-Hillcrest,3668,False,0.6016
+4125700,Queens,Pomonok-Electchester-Hillcrest,3418,False,0.8614
+4126500,Queens,Pomonok-Electchester-Hillcrest,1843,False,0.6119
+4126700,Queens,Pomonok-Electchester-Hillcrest,4821,False,0.563
+4127700,Queens,Jamaica Estates-Holliswood,3331,False,0.2255
+4128300,Queens,Cunningham Park,0,True,0.0
+4129102,Queens,Oakland Gardens-Hollis Hills,4083,False,0.3008
+4129103,Queens,Oakland Gardens-Hollis Hills,4477,False,0.3311
+4129104,Queens,Oakland Gardens-Hollis Hills,4384,False,0.4545
+4130100,Queens,Bellerose,4075,False,0.3542
+4133300,Queens,Fresh Meadows-Utopia,4115,False,0.4607
+4133900,Queens,Fresh Meadows-Utopia,1310,False,0.2801
+4134100,Queens,Fresh Meadows-Utopia,3508,False,0.7001
+4134701,Queens,Fresh Meadows-Utopia,5313,False,0.6992
+4134702,Queens,Fresh Meadows-Utopia,4726,False,0.4566
+4136700,Queens,Oakland Gardens-Hollis Hills,6585,False,0.447
+4137700,Queens,Oakland Gardens-Hollis Hills,7882,False,0.6931
+4138501,Queens,Bayside,4515,False,0.3948
+4138502,Queens,Alley Pond Park,94,True,0.0
+4139900,Queens,Bayside,1662,False,0.5617
+4140300,Queens,Bayside,2729,False,0.5446
+4140901,Queens,Auburndale,1261,False,0.4647
+4140902,Queens,Auburndale,2647,False,0.7159
+4141700,Queens,Auburndale,5017,False,0.6007
+4142900,Queens,Auburndale,4086,False,0.5722
+4143500,Queens,Bayside,2553,False,0.2246
+4144100,Queens,Bayside,3172,False,0.3153
+4144700,Queens,Bayside,3436,False,0.8566
+4145101,Queens,Auburndale,1037,False,0.6052
+4145102,Queens,Auburndale,2748,False,0.8213
+4145900,Queens,Auburndale,2854,False,0.2729
+4146300,Queens,Auburndale,2951,False,0.7095
+4146700,Queens,Bayside,2828,False,0.4775
+4147100,Queens,Bayside,3322,False,0.5684
+4147900,Queens,Douglaston-Little Neck,4649,False,0.4885
+4148300,Queens,Douglaston-Little Neck,2960,False,0.3525
+4150701,Queens,Douglaston-Little Neck,3295,False,0.3484
+4150702,Queens,Douglaston-Little Neck,3184,False,0.6612
+4152901,Queens,Douglaston-Little Neck,6291,False,0.4605
+4152902,Queens,Douglaston-Little Neck,6168,False,0.1698
+4155101,Queens,Glen Oaks-Floral Park-New Hyde Park,2075,False,0.0544
+4155103,Queens,Glen Oaks-Floral Park-New Hyde Park,4986,False,0.3837
+4155104,Queens,Glen Oaks-Floral Park-New Hyde Park,3867,False,0.5505
+4156700,Queens,Bellerose,1652,False,0.8831
+4157101,Queens,Bellerose,8902,False,0.5056
+4157102,Queens,Bellerose,2297,False,0.4748
+4157901,Queens,Glen Oaks-Floral Park-New Hyde Park,5825,False,0.3617
+4157902,Queens,Glen Oaks-Floral Park-New Hyde Park,4218,False,0.4853
+4157903,Queens,Glen Oaks-Floral Park-New Hyde Park,4378,False,0.5033
+4161700,Queens,Bellerose,5155,False,0.1681
+4162100,Queens,Bellerose,6244,False,0.73
+5000300,Staten Island,St. George-New Brighton,2187,False,0.7055
+5000600,Staten Island,Rosebank-Shore Acres-Park Hill,2484,False,0.8437
+5000700,Staten Island,St. George-New Brighton,4578,False,0.8694
+5000800,Staten Island,Rosebank-Shore Acres-Park Hill,5751,False,0.6418
+5000900,Staten Island,St. George-New Brighton,1924,False,0.7395
+5001100,Staten Island,St. George-New Brighton,3106,False,0.877
+5001700,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,1543,False,0.7754
+5001800,Staten Island,Fort Wadsworth,525,False,0.1453
+5002001,Staten Island,Rosebank-Shore Acres-Park Hill,2883,False,0.5389
+5002002,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,3143,False,0.5859
+5002100,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,4854,False,0.9
+5002700,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,1843,False,0.8777
+5002900,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,4956,False,0.8781
+5003300,Staten Island,West New Brighton-Silver Lake-Grymes Hill,3758,False,0.6144
+5003600,Staten Island,Rosebank-Shore Acres-Park Hill,3189,False,0.5434
+5003900,Staten Island,West New Brighton-Silver Lake-Grymes Hill,2319,False,0.5142
+5004001,Staten Island,Tompkinsville-Stapleton-Clifton-Fox Hills,3159,False,0.6383
+5004002,Staten Island,Rosebank-Shore Acres-Park Hill,2395,False,0.2905
+5004003,Staten Island,Rosebank-Shore Acres-Park Hill,2961,False,0.8888
+5004004,Staten Island,Rosebank-Shore Acres-Park Hill,4361,False,0.7087
+5004700,Staten Island,West New Brighton-Silver Lake-Grymes Hill,3158,False,0.4077
+5005000,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,4624,False,0.7096
+5005901,Staten Island,West New Brighton-Silver Lake-Grymes Hill,3316,False,0.4362
+5005902,Staten Island,West New Brighton-Silver Lake-Grymes Hill,0,True,0.0
+5006400,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,3480,False,0.8675
+5006700,Staten Island,West New Brighton-Silver Lake-Grymes Hill,2737,False,0.3322
+5007001,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,3180,False,0.1902
+5007002,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,6761,False,0.4953
+5007400,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,4998,False,0.7851
+5007500,Staten Island,West New Brighton-Silver Lake-Grymes Hill,4269,False,0.6357
+5007700,Staten Island,St. George-New Brighton,1646,False,0.5248
+5008100,Staten Island,St. George-New Brighton,4622,False,0.9123
+5009601,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,4673,False,0.3934
+5009602,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,3353,False,0.517
+5009701,Staten Island,West New Brighton-Silver Lake-Grymes Hill,4288,False,0.3687
+5009702,Staten Island,Snug Harbor,0,True,0.0
+5010500,Staten Island,West New Brighton-Silver Lake-Grymes Hill,4545,False,0.7353
+5011201,Staten Island,New Dorp-Midland Beach,5846,False,0.4948
+5011203,Staten Island,New Dorp-Midland Beach,6622,False,0.6108
+5011204,Staten Island,Miller Field,260,False,0.0686
+5011401,Staten Island,Grasmere-Arrochar-South Beach-Dongan Hills,3273,False,0.7714
+5011402,Staten Island,New Dorp-Midland Beach,3532,False,0.5465
+5012100,Staten Island,West New Brighton-Silver Lake-Grymes Hill,3076,False,0.02
+5012200,Staten Island,New Dorp-Midland Beach,3976,False,0.3012
+5012500,Staten Island,West New Brighton-Silver Lake-Grymes Hill,3020,False,0.5149
+5012804,Staten Island,New Dorp-Midland Beach,4574,False,0.3938
+5012805,Staten Island,Oakwood-Richmondtown,2370,False,0.2078
+5012806,Staten Island,Oakwood-Richmondtown,5595,False,0.6138
+5013201,Staten Island,Oakwood-Richmondtown,1417,False,0.1827
+5013203,Staten Island,Great Kills-Eltingville,6684,False,0.2362
+5013204,Staten Island,Oakwood-Richmondtown,5246,False,0.2826
+5013301,Staten Island,West New Brighton-Silver Lake-Grymes Hill,1091,False,0.953
+5013302,Staten Island,Port Richmond,3846,False,0.7876
+5013400,Staten Island,New Dorp-Midland Beach,4225,False,0.5474
+5013800,Staten Island,Oakwood-Richmondtown,6705,False,0.4318
+5014100,Staten Island,Port Richmond,2463,False,0.7501
+5014604,Staten Island,Great Kills-Eltingville,7392,False,0.1943
+5014605,Staten Island,Great Kills-Eltingville,4043,False,0.1413
+5014606,Staten Island,Great Kills-Eltingville,5732,False,0.1006
+5014607,Staten Island,Great Kills-Eltingville,4841,False,0.1502
+5014608,Staten Island,Great Kills-Eltingville,3304,False,0.1559
+5014700,Staten Island,Westerleigh-Castleton Corners,3288,False,0.1109
+5015100,Staten Island,Westerleigh-Castleton Corners,6017,False,0.2067
+5015400,Staten Island,Great Kills Park,0,True,0.0
+5015601,Staten Island,Great Kills-Eltingville,6262,False,0.057
+5015602,Staten Island,Great Kills-Eltingville,3533,False,0.0388
+5015603,Staten Island,Great Kills-Eltingville,4903,False,0.2966
+5016901,Staten Island,Westerleigh-Castleton Corners,3870,False,0.4847
+5017005,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,4873,False,0.3421
+5017007,Staten Island,Arden Heights-Rossville,6457,False,0.4122
+5017009,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,5186,False,0.2118
+5017011,Staten Island,Great Kills-Eltingville,4920,False,0.1955
+5017012,Staten Island,Great Kills-Eltingville,4364,False,0.2428
+5017013,Staten Island,Arden Heights-Rossville,4158,False,0.3212
+5017014,Staten Island,Arden Heights-Rossville,4377,False,0.1057
+5017015,Staten Island,Arden Heights-Rossville,2940,False,0.0042
+5017016,Staten Island,Arden Heights-Rossville,4758,False,0.0681
+5017300,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,2372,False,0.8294
+5017600,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,4963,False,0.0299
+5017701,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,3556,False,0.3459
+5017702,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,2331,False,0.1329
+5018100,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,3268,False,0.5374
+5018701,Staten Island,Westerleigh-Castleton Corners,1931,False,0.2521
+5018703,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,4794,False,0.7368
+5018704,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,3770,False,0.5438
+5018901,Staten Island,Westerleigh-Castleton Corners,5216,False,0.3634
+5018902,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,6277,False,0.3967
+5019700,Staten Island,Westerleigh-Castleton Corners,1840,False,0.235
+5019800,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,7733,False,0.1913
+5020100,Staten Island,Westerleigh-Castleton Corners,3777,False,0.5028
+5020701,Staten Island,Port Richmond,3168,False,0.6353
+5020702,Staten Island,Port Richmond,2311,False,0.8477
+5020803,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,8451,False,0.217
+5020804,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,6055,False,0.2268
+5020805,Staten Island,Arden Heights-Rossville,6446,False,0.1175
+5020806,Staten Island,Arden Heights-Rossville,2514,False,0.4052
+5021300,Staten Island,Port Richmond,5027,False,0.7307
+5022300,Staten Island,Mariner's Harbor-Arlington-Graniteville,2765,False,0.7739
+5022601,Staten Island,Annadale-Huguenot-Prince's Bay-Woodrow,6946,False,0.1291
+5022602,Staten Island,Tottenville-Charleston,1323,False,0.541
+5022801,Staten Island,Freshkills Park (South),23,False,0.0359
+5022802,Staten Island,Freshkills Park (North),0,True,0.0
+5023100,Staten Island,Mariner's Harbor-Arlington-Graniteville,5259,False,0.5558
+5023900,Staten Island,Mariner's Harbor-Arlington-Graniteville,3729,False,0.7178
+5024401,Staten Island,Tottenville-Charleston,5704,False,0.2434
+5024402,Staten Island,Tottenville-Charleston,5028,False,0.163
+5024700,Staten Island,Port Richmond,2886,False,0.6376
+5024800,Staten Island,Tottenville-Charleston,4864,False,0.2156
+5025100,Staten Island,Westerleigh-Castleton Corners,6002,False,0.0888
+5027301,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,4034,False,0.4438
+5027302,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,4158,False,0.405
+5027702,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,6540,False,0.5642
+5027704,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,4832,False,0.5514
+5027705,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,6401,False,0.4805
+5027706,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,3625,False,0.3514
+5027900,Staten Island,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,2288,False,0.4221
+5029102,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,3322,False,0.5163
+5029104,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,6819,False,0.3759
+5029105,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,4593,False,0.367
+5029106,Staten Island,New Springville-Willowbrook-Bulls Head-Travis,3529,False,0.196
+5030301,Staten Island,Mariner's Harbor-Arlington-Graniteville,5628,False,0.3037
+5030302,Staten Island,Mariner's Harbor-Arlington-Graniteville,6663,False,0.5271
+5031901,Staten Island,Mariner's Harbor-Arlington-Graniteville,3422,False,0.8176
+5031902,Staten Island,Mariner's Harbor-Arlington-Graniteville,5298,False,0.71
+5032300,Staten Island,Mariner's Harbor-Arlington-Graniteville,1105,False,0.339
+5990100,Staten Island,Hoffman & Swinburne Islands,0,True,0.0

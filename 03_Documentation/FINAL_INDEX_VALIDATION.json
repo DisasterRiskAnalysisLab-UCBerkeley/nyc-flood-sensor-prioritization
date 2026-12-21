@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tracts": 2325,
+  "use_case_weight_sum": 1.0,
+  "equity_weight_sum": 1.0,
+  "gamma": 0.5,
+  "positive_Va_tracts": 2295,
+  "positive_Vb_tracts": 1159,
+  "positive_final_index_tracts": 2298,
+  "maximum_final_index_combined": 0.9799996616420512,
+  "maximum_final_index": 1.0,
+  "minimum_positive_final_index": 0.0004351610095735,
+  "mean_final_index_combined": 0.37166350411132193,
+  "mean_final_index": 0.494509671804374,
+  "unique_final_index_values": 2226,
+  "tied_final_index_value_groups": 9,
+  "largest_final_index_tie": 27,
+  "Va_Vb_percentile_pearson_correlation": 0.381485461816138,
+  "csv_gpkg_attributes_match": true,
+  "top100_matches_full_output": true
+}
